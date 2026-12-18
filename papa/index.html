@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Brief Diario para mi Papá — Viernes 18 de diciembre de 2026</title>
+<style>
+  :root{
+    color-scheme: light;
+    --bg:#ffffff;
+    --surface:#ffffff;
+    --ink:#363737;
+    --meta:#868787;
+    --line:#E6E6E6;
+    --accent:#FF0000;
+    --chip:#F0F0F0;
+    --fs:19px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:clip}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:var(--fs);line-height:1.55;font-weight:400;
+    overflow-x:clip;max-width:100%;
+  }
+  img,video,audio,iframe{max-width:100%}
+  h1,h2,h3,p,li,blockquote{overflow-wrap:break-word}
+  .table-wrap,.table-scroll{width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;border:1px solid var(--line);border-radius:6px;margin:12px 0;background:var(--surface)}
+  .table-wrap table,.table-scroll table{margin:0;border:0}
+  table{width:100%;max-width:100%;border-collapse:collapse;font-size:.92em;line-height:1.45}
+  th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:break-word}
+  th{font-weight:700}
+  tr:last-child td{border-bottom:0}
+  body.large{--fs:21.5px}
+  a{color:var(--ink);text-underline-offset:3px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 64px}
+
+  .masthead{border-bottom:1px solid var(--line);padding:28px 0 20px;margin-bottom:0}
+  .masthead-name{text-align:center;text-transform:uppercase;letter-spacing:.3em;font-weight:700;font-size:.92em;margin:0 0 16px;color:var(--ink)}
+  .dateline{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:center;font-size:.78em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--meta)}
+  .dateline .place{color:var(--ink)}
+  h1{font-weight:700;font-size:2.05em;line-height:1.12;margin:14px 0 8px;letter-spacing:-.01em}
+  .standfirst{font-size:1.05em;color:var(--meta);margin:0;max-width:38em}
+  .criteria{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:.82em;color:var(--meta)}
+  .criteria strong{color:var(--ink)}
+  .notice{margin-top:14px;background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:14px 18px;font-size:.95em}
+  .greeting{margin-top:16px;border:1px solid var(--line);border-radius:0;padding:16px 20px;background:var(--surface)}
+  .greeting .hello{font-weight:700;font-size:1.3em;margin:0 0 6px}
+  .greeting blockquote{margin:8px 0 4px;padding:0;font-size:1.08em;line-height:1.4}
+  .greeting .author{font-size:.82em;color:var(--meta);margin:0}
+  .greeting .qlabel{font-size:.7em;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+
+  .audio-brief{margin-top:16px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:0;padding:20px 22px}
+  .audio-brief h2{font-size:1.45em;font-weight:700;line-height:1.15;margin:0 0 6px;color:var(--ink);display:flex;align-items:center;gap:10px}
+  .audio-brief h2 .audio-icon{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--chip);display:inline-flex;align-items:center;justify-content:center;font-size:1.05em}
+  .audio-brief p{margin:0 0 16px;color:var(--meta);font-size:1em;line-height:1.45;max-width:36em}
+  .audio-player{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .audio-play-btn{flex:0 0 auto;width:76px;height:76px;border-radius:50%;border:0;background:var(--accent);color:#ffffff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+  .audio-play-btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .audio-play-btn svg{width:32px;height:32px;display:block}
+  .audio-play-btn .icon-pause{display:none}
+  .audio-play-btn.is-playing .icon-play{display:none}
+  .audio-play-btn.is-playing .icon-pause{display:block}
+  .audio-main{flex:1 1 260px;min-width:220px}
+  .audio-label{font-weight:700;font-size:.95em;line-height:1.2;margin-bottom:8px;color:var(--ink)}
+  .audio-label span{font-weight:400;color:var(--meta);font-size:.88em}
+  .audio-progress-wrap{display:flex;align-items:center;gap:10px}
+  .audio-time{font-size:.82em;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--meta);min-width:36px}
+  .audio-progress{flex:1;-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:999px;background:var(--line);outline:none;cursor:pointer}
+  .audio-progress::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:#ffffff;border:2px solid var(--ink);cursor:pointer}
+  .audio-progress::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#ffffff;border:2px solid var(--ink);cursor:pointer}
+  .audio-progress:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .audio-native{width:100%;margin-top:14px;height:48px}
+  .audio-hint{font-size:.82em;color:var(--meta);margin-top:10px}
+  @media (max-width:560px){ .audio-brief{padding:18px} .audio-player{gap:14px} .audio-play-btn{width:72px;height:72px} }
+
+  /* ===== Barra lateral vertical: buscar y filtrar (Whitepaper) ===== */
+  .layout{display:block}
+  .main-content{min-width:0;padding-top:20px}
+  @media (min-width:1024px){ .main-content{padding-top:0} }
+  .sidebar-toggle-btn{display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:10px 16px;margin:16px 0 0;border:1px solid #E6E6E6;border-radius:6px;background:#ffffff;color:#363737;font:inherit;font-size:.95em;font-weight:700;cursor:pointer;text-align:left}
+  .sidebar-toggle-btn .chev{transition:transform .18s ease;color:#FF0000;flex:0 0 auto}
+  .sidebar-toggle-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+  .sidebar{display:none}
+  .sidebar.is-open{display:block;margin-top:12px}
+  .sidebar-panel{background:#ffffff;border:1px solid #E6E6E6;border-radius:6px;padding:16px}
+  .sidebar-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+  .sidebar-title{font-size:.76em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#363737;margin:0}
+  .sidebar-close{flex:0 0 auto;width:36px;height:36px;border-radius:6px;border:1px solid #E6E6E6;background:#ffffff;color:#363737;font:inherit;font-size:.95em;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
+  .search{display:flex;align-items:center;gap:8px;background:#ffffff;border:1px solid #E6E6E6;border-radius:6px;padding:0 12px;min-height:48px;min-width:0;width:100%}
+  .search input{flex:1;border:0;background:transparent;color:#363737;font:inherit;font-size:.9em;outline:none;min-height:48px;min-width:0;width:100%}
+  .search input::placeholder{color:#868787}
+  .btn{min-height:44px;padding:10px 14px;border-radius:6px;border:1px solid #E6E6E6;background:#ffffff;color:#363737;font:inherit;font-size:.88em;font-weight:700;cursor:pointer;width:100%;text-align:left}
+  .btn[aria-pressed="true"]{background:#FF0000;color:#ffffff;border-color:#FF0000}
+  .sidebar .btn{margin-top:14px}
+  nav.sections{display:flex;flex-direction:column;gap:6px;margin-top:14px;flex-wrap:nowrap}
+  nav.sections a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:6px;background:#ffffff;border:1px solid #E6E6E6;color:#363737;text-decoration:none;font-size:.88em;font-weight:700;width:100%}
+  nav.sections a:hover{border-color:#FF0000;color:#FF0000;text-decoration:none}
+
+  .summary{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:0;padding:20px 22px;margin-bottom:22px}
+  .summary h2{margin:0 0 10px;font-size:1.25em;font-weight:700;color:var(--ink)}
+  .summary ol{margin:0;padding-left:1.3em}
+  .summary li{margin:6px 0}
+  .summary li::marker{font-weight:700;color:var(--accent)}
+
+  .figures{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:8px}
+  .figure{background:var(--surface);border:1px solid var(--line);border-radius:0;padding:14px 14px 12px}
+  .figure .num{font-weight:700;font-size:1.45em;line-height:1.05;color:var(--ink)}
+  .figure .lab{font-size:.74em;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--meta);margin-top:4px}
+  .figure .note{font-size:.8em;color:var(--meta);margin-top:4px}
+  .figure.wide{grid-column:1/-1}
+  @media (max-width:640px){ .figures{grid-template-columns:repeat(2,1fr)} h1{font-size:1.7em} }
+
+  section{margin-top:56px;scroll-margin-top:24px}
+  .sec-head{display:flex;gap:12px;align-items:baseline;border-top:1px solid var(--line);padding-top:16px;margin-bottom:6px}
+  .sec-head .kicker{font-size:.72em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--meta);white-space:nowrap}
+  .sec-head h2{font-size:1.55em;font-weight:700;margin:0;line-height:1.15}
+  .sec-intro{color:var(--meta);font-size:.92em;margin:8px 0 14px}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:0;padding:18px 20px;margin:12px 0}
+  .card h3{font-size:1.22em;font-weight:700;line-height:1.25;margin:0 0 6px}
+  .card p{margin:6px 0}
+  .tag{display:inline-block;font-size:.68em;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:3px 9px;border-radius:6px;background:var(--chip);color:var(--ink);margin-bottom:8px}
+  .tag.update{color:var(--accent)}
+  .impact{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:.9em;margin-top:10px}
+  .impact strong{color:var(--ink)}
+  .source{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:.8em;color:var(--meta)}
+  .source .src-name{font-weight:700;color:var(--ink)}
+  .source a{font-weight:600;color:var(--accent)}
+  .note-photo{margin:12px 0 4px}
+  .note-photo img{width:100%;height:auto;display:block;border-radius:0;border:0}
+  .note-photo figcaption{font-size:.78em;color:var(--meta);margin-top:6px}
+
+  .deepdive{border:1px solid var(--line);background:var(--surface);border-radius:0;padding:22px 24px;margin:12px 0}
+  .deepdive h3{font-size:1.35em;font-weight:700;margin:4px 0 8px;line-height:1.25}
+  .deepdive h4{font-size:1.14em;font-weight:700;margin:24px 0 6px;color:var(--ink);line-height:1.3}
+  .deepdive p{margin:8px 0}
+  .deepdive ul{margin:6px 0 10px;padding-left:1.25em}
+  .deepdive li{margin:6px 0}
+  .correction{background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:12px 16px;margin:12px 0;font-size:.95em}
+  .deepdive .source{margin-top:8px;margin-bottom:4px}
+
+  .empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:6px;padding:18px;text-align:center;color:var(--meta)}
+  .deepdive-cta{margin-top:56px;background:var(--surface);border:1px solid var(--line);border-radius:0;padding:24px}
+  .deepdive-cta h2{font-size:1.5em;font-weight:700;line-height:1.2;margin:0 0 10px}
+  .deepdive-cta p{margin:0 0 20px;color:var(--meta);max-width:42em}
+  .deepdive-cta-btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 28px;border-radius:6px;background:var(--accent);color:#ffffff;font-weight:700;font-size:1.05em;line-height:1.25;text-decoration:none;text-align:center}
+  .deepdive-cta-btn:hover{text-decoration:underline}
+  .deepdive-cta-btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  @media (max-width:767px){ .deepdive-cta{padding:20px 16px} .deepdive-cta h2{font-size:1.32em} .deepdive-cta-btn{display:flex;width:100%} }
+  @media (min-width:1024px){ .deepdive-cta{padding:28px 32px} .deepdive-cta h2{font-size:1.65em} }
+  footer{margin-top:64px;border-top:1px solid var(--line);padding-top:16px;font-size:.82em;color:var(--meta)}
+  .hidden{display:none !important}
+  @media print{ .sidebar,.sidebar-toggle-btn{display:none !important} .layout{display:block} body{font-size:12pt} }
+
+  @media (max-width:767px){
+    .wrap{padding:0 14px 48px;max-width:100%}
+    section{scroll-margin-top:12px;margin-top:48px}
+    .layout{display:block;margin-top:0}
+    .sidebar-toggle-btn{display:flex;margin-top:14px;min-height:48px}
+    .sidebar{display:none}
+    .sidebar.is-open{display:block;margin-top:10px}
+    .sidebar-panel{padding:14px}
+    .search{min-height:46px;padding:0 10px;gap:6px}
+    .search input{min-height:46px;font-size:.9em}
+    .btn{min-height:44px;padding:8px 12px;font-size:.88em}
+    nav.sections{flex-direction:column;flex-wrap:nowrap;margin-top:12px;gap:6px}
+    nav.sections a{min-height:42px;padding:6px 12px;font-size:.88em;white-space:normal;overflow-wrap:break-word;width:100%}
+    h1{font-size:1.62em;line-height:1.18;overflow-wrap:break-word}
+    .standfirst{font-size:.98em}
+    .masthead{padding:20px 0 14px}
+    .masthead-name{letter-spacing:.22em;font-size:.85em}
+    .greeting{padding:14px 14px}
+    .greeting .hello{font-size:1.18em;line-height:1.3}
+    .greeting blockquote{font-size:1em}
+    .sec-head{flex-wrap:wrap;gap:2px 10px;align-items:flex-start}
+    .sec-head .kicker{white-space:normal;flex:1 1 100%}
+    .sec-head h2{font-size:1.42em;line-height:1.2;flex:1 1 100%}
+    .card{padding:16px 14px;margin:10px 0}
+    .card h3{font-size:1.14em;line-height:1.3}
+    .deepdive{padding:18px 14px}
+    .summary{padding:16px 14px}
+    .audio-brief{padding:16px 14px}
+    .audio-main{flex:1 1 100%;min-width:0}
+    .figures{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .figure{padding:12px 10px;min-width:0}
+    .figure .num{font-size:1.22em;line-height:1.1;overflow-wrap:anywhere;word-break:break-word}
+    .figure .lab,.figure .note{overflow-wrap:break-word}
+    .table-wrap,.table-scroll{margin-left:0;margin-right:0;padding-right:2px;scrollbar-width:thin}
+    table{font-size:.86em}
+    th,td{padding:8px 9px;min-width:0}
+    section table,article table,.card table{display:table}
+    footer{overflow-wrap:break-word}
+  }
+  @media (max-width:380px){
+    .figures{grid-template-columns:1fr 1fr}
+    .figure .num{font-size:1.08em}
+  }
+
+  /* ===== Tableta: transición entre celular y laptop ===== */
+  @media (min-width:768px) and (max-width:1023px){
+    .wrap{max-width:920px;padding:0 24px 64px}
+  }
+
+  /* ===== Laptop / pantalla grande: barra lateral vertical fija (>=1024px) ===== */
+  @media (min-width:1024px){
+    :root{--fs:20px}
+    body.large{--fs:22.5px}
+    body{line-height:1.6}
+    .wrap{max-width:1280px;padding:0 36px 80px}
+    .masthead{padding:36px 0 24px}
+    h1{font-size:2.4em;max-width:24em}
+    .standfirst{font-size:1.08em;max-width:54em}
+    .greeting{padding:20px 24px}
+    .audio-brief{padding:24px 28px}
+    .audio-brief p{max-width:54em}
+    .sidebar-toggle-btn{display:none !important}
+    .layout{display:grid;grid-template-columns:264px minmax(0,1fr);gap:32px;align-items:start;margin-top:24px}
+    .sidebar{display:block !important;margin-top:0;position:sticky;top:24px;max-height:calc(100vh - 48px);overflow-y:auto;overscroll-behavior:contain}
+    .sidebar-panel{padding:18px}
+    .sidebar-close{display:none !important}
+    nav.sections{gap:6px}
+    nav.sections a{font-size:.88em;padding:8px 12px}
+    .summary{padding:24px 28px;margin-bottom:26px}
+    .summary ol{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;row-gap:4px}
+    .summary li:last-child{grid-column:1/-1}
+    .figures{gap:14px;margin-bottom:12px}
+    .figure{padding:18px 18px 14px}
+    .figure .num{font-size:1.6em}
+    section{margin-top:64px}
+    .sec-head h2{font-size:1.7em}
+    .sec-intro{max-width:72em}
+    /* Notas de cada sección en dos columnas */
+    section[data-section]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px;align-items:start}
+    section[data-section] > .sec-head,
+    section[data-section] > .sec-intro{grid-column:1/-1}
+    section[data-section] > .sec-head{margin-bottom:-4px}
+    section[data-section] > .sec-intro{margin:0 0 2px}
+    section[data-section] > .card{margin:0;height:100%;min-width:0;padding:20px 22px}
+    /* Una sola nota en la sección: ocupa todo el ancho */
+    section[data-section]:has(> .card:only-of-type) > .card{grid-column:1/-1}
+    /* Deep dive: análisis largo, a todo el ancho para leer cómodo */
+    section[data-section] > .deepdive{grid-column:1/-1;margin:0;padding:28px 32px}
+    .deepdive h3{font-size:1.45em}
+    .deepdive p,.deepdive li{max-width:72em}
+    footer{margin-top:72px}
+  }
+  @media (min-width:1280px){
+    .wrap{max-width:1320px}
+    .layout{grid-template-columns:272px minmax(0,1fr);gap:36px}
+  }
+  /* Tableta: panel desplegable como en celular, sin barra fija */
+  @media (min-width:768px) and (max-width:1023px){
+    .sidebar-toggle-btn{display:flex}
+    .sidebar{display:none}
+    .sidebar.is-open{display:block}
+    .layout{display:block}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+<p class="masthead-name">Brief Diario para mi Papá</p>
+<div class="dateline"><span>Viernes 18 de diciembre de 2026</span><span class="place">Durango, México</span><span>Edición de hoy</span></div>
+<div class="greeting"><p class="hello">Buenos días, papá, que tengas un excelente día.</p><p class="qlabel">La frase de hoy, para arrancar</p><blockquote>«No es que tengamos poco tiempo, sino que perdemos mucho».</blockquote><p class="author">— Séneca.</p></div>
+<section class="audio-brief" aria-label="Escuchar el brief en audio"><h2><span class="audio-icon" aria-hidden="true">🎧</span> Escuchar el brief</h2><p>Papá, si no quieres leerlo todo, aquí te dejo la versión en audio, es un resumen.</p><div class="audio-player"><button type="button" class="audio-play-btn" id="audioPlayBtn" aria-label="Reproducir el resumen en audio" aria-pressed="false"><svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.5" height="14" rx="1"/><rect x="13.5" y="5" width="4.5" height="14" rx="1"/></svg></button><div class="audio-main"><div class="audio-label" id="audioLabel">▶ Reproducir resumen <span>· Viernes 18 de diciembre de 2026 · 1:56</span></div><div class="audio-progress-wrap"><span class="audio-time" id="audioCurrent">0:00</span><input type="range" class="audio-progress" id="audioProgress" value="0" min="0" max="100" step="0.1" aria-label="Progreso del audio"><span class="audio-time" id="audioDuration">--:--</span></div><div class="audio-hint">Toca el botón grande para escuchar aquí mismo, sin descargar ningún archivo.</div></div></div><audio id="briefAudio" preload="none" data-audio-src="assets/brief-2026-12-18-voz.mp3"></audio></section>
+<h1>Hoy empiezan las vacaciones del SAT y es el día de pagar el aguinaldo; Banxico dejó la tasa en 6.25%</h1>
+<p class="standfirst">Viernes con secciones especiales: el SAT entra en receso hasta el 4 de enero sin recorrer declaraciones ni pagos, hoy conviene pagar el aguinaldo y Banxico mantuvo su tasa. En Durango, Presupuesto 2027 sin nuevos impuestos y desfile navideño hoy a las 19:00. Al final, tu deep dive sobre las vacaciones del SAT, el libro de la semana y el fin de semana en Durango.</p>
+<p class="criteria"><strong>Criterio de esta edición:</strong> prioridad a las fuentes oficiales y a la prensa seria y verificada, con prensa local seria de Durango cuando reporta datos oficiales. Sin notas amarillistas y sin partidismo: hechos, cifras y la fuente debajo de cada noticia.</p>
+</header>
+<button type="button" class="sidebar-toggle-btn" id="sidebarToggle" aria-expanded="false" aria-controls="sidebar">Buscar y filtrar <span class="chev" aria-hidden="true">▾</span></button>
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Buscar y filtrar"><div class="sidebar-panel"><div class="sidebar-head"><p class="sidebar-title">Buscar y filtrar</p><button type="button" class="sidebar-close" id="sidebarClose" aria-label="Cerrar Buscar y filtrar">✕</button></div><label class="search"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Buscar en el brief: SAT, aguinaldo, gasolineras, Durango, Cowboys, Chivas, Real Madrid…" aria-label="Buscar en el brief"></label><nav class="sections" id="sectionsNav" aria-label="Secciones"><a href="#fiscal">⚖️ Lo fiscal</a><a href="#clientes">⛽ Tus clientes</a><a href="#durango">📍 Durango</a><a href="#mexico">🇲🇽 México</a><a href="#mundo">🌎 Internacional</a><a href="#deportes">⚽ Deportes</a><a href="#cine">🎬 Cine y cultura</a><a href="#viernes">🗓️ Viernes</a><a href="#deepdive">🔎 Deep dive especial</a></nav><button class="btn" id="fontBtn" aria-pressed="false" title="Letra más grande">A+ Letra grande</button></div></aside>
+<main class="main-content">
+<div class="summary" aria-label="Resumen en 60 segundos"><h2>⏱️ El día en 60 segundos</h2><ol>
+<li><strong>Hoy empiezan las vacaciones del SAT</strong> (18 dic–4 ene): se pausan plazos de trámites, no declaraciones ni pagos.</li>
+<li><strong>Aguinaldo:</strong> hoy viernes es el día prudente para pagarlo; la ley dice antes del 20.</li>
+<li><strong>Gasolineras:</strong> Onexpo Durango plantea Magna a $24.50 en 2027; aún no es aumento autorizado.</li>
+<li><strong>Banxico mantuvo la tasa en 6.25%</strong> y anticipa pausa prolongada.</li>
+<li><strong>Durango:</strong> Presupuesto 2027 sin nuevos impuestos y desfile navideño hoy 19:00 h.</li>
+</ol></div>
+<div class="figures" aria-label="Cifras del día">
+<div class="figure"><div class="num">6.25%</div><div class="lab">Tasa Banxico</div><div class="note">Pausa, 4 votos contra 1.</div></div>
+<div class="figure"><div class="num">18 dic–4 ene</div><div class="lab">Vacaciones SAT</div><div class="note">Plazos de trámites pausados.</div></div>
+<div class="figure"><div class="num">31 dic</div><div class="lab">DIOT noviembre</div><div class="note">No se recorre por vacaciones.</div></div>
+<div class="figure"><div class="num">$24.50</div><div class="lab">Magna 2027</div><div class="note">Planteamiento Onexpo, no autorizado.</div></div>
+<div class="figure"><div class="num">19:00 h</div><div class="lab">Desfile hoy</div><div class="note">Av. 20 de Noviembre, Durango.</div></div>
+</div>
+<section id="fiscal" data-section><div class="sec-head"><span class="kicker">Lo más importante</span><h2>⚖️ Lo fiscal primero</h2></div><p class="sec-intro">Hoy empieza el receso del SAT y es el día prudente para pagar el aguinaldo.</p><article class="card" data-search="sat quinta rmf dof rfc oficina virtual resico diesel"><span class="tag">Fiscal · SAT · RMF</span><h3>Quinta Modificación a la RMF 2026 ya está en el DOF</h3><p>Publicada ayer 17 de diciembre y en vigor hoy: además de las vacaciones del SAT, abre la inscripción al RFC por oficina virtual para personas físicas que pueden optar por RESICO y ajusta el precio base del diésel (1.47 pesos por litro el 17, 23 y 30 de diciembre). El detalle de las vacaciones va en el deep dive que pediste, al final.</p><p class="source">Fuente: <span class="src-name">Radar Contable</span> · <a href="https://radarcontable.mx/noticias/quinta-modificacion-rmf-2026-vacaciones-sat-dof-17-diciembre/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="aguinaldo 20 diciembre multa uma patrones"><span class="tag">Fiscal · Laboral</span><h3>Aguinaldo: hoy viernes es el día prudente para pagarlo</h3><p>La Ley Federal del Trabajo exige pagarlo antes del 20 de diciembre y este año el 20 cae en domingo. Mínimo 15 días de salario; no pagarlo expone al patrón a multa de 50 a 5,000 UMA, hasta $586,550 por trabajador afectado.</p><p class="source">Fuente: <span class="src-name">Bloomberg Línea</span> · <a href="https://www.bloomberglinea.com/latinoamerica/mexico/aguinaldo-2026-que-pasa-si-no-te-lo-pagan-antes-del-20-de-diciembre/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article></section><section id="clientes" data-section><div class="sec-head"><span class="kicker">Gasolineras · Ferreterías · Moteles · Carpintería</span><h2>⛽ Alrededor de tus clientes</h2></div><p class="sec-intro">El planteamiento de precios de combustibles para 2027, desde Durango.</p><article class="card" data-search="gasolineras magna diesel onexpo durango 2027 precios"><span class="tag">Tus clientes · Gasolineras</span><h3>Magna podría ir a $24.50 en 2027, plantea Onexpo Durango</h3><p>Fernando Favila, de Onexpo Durango, plantea Magna hasta $24.50 por litro y diésel +50 a 75 centavos en 2027 por costos salariales, laborales y de nuevos mecanismos de pago. No es aumento autorizado: febrero de 2027, cuando vence el acuerdo de precios, será el mes clave.</p><p class="source">Fuente: <span class="src-name">Posta Durango</span> · <a href="https://www.posta.com.mx/durango/cuanto-costara-la-gasolina-en-2027-onexpo-durango-preve-incremento-en-magna-y-diesel/vl2292497" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article></section><section id="durango" data-section><div class="sec-head"><span class="kicker">Durango, México</span><h2>📍 Durango hoy</h2></div><p class="sec-intro">Cierre de periodo en el Congreso y arranque navideño en la capital.</p><article class="card" data-search="durango congreso presupuesto 2027 impuestos"><span class="tag">Durango · Congreso</span><h3>Presupuesto 2027 aprobado por unanimidad, sin nuevos impuestos</h3><p>El Congreso cerró su periodo destacando la aprobación unánime del Paquete Económico 2027: $55,494 millones, unos $4,000 millones más que el ejercicio anterior, sin nuevos endeudamientos ni cargas tributarias, con 57% del gasto a desarrollo social.</p><p class="source">Fuente: <span class="src-name">Notigram</span> · <a href="https://notigram.com/durango-estado/local/durango-necesita-acuerdos-no-disputa-politica-en-el-congreso-ernesto-alanis-20261217-1841878" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="durango pan pri coalicion iepc elecciones"><span class="tag">Durango · Elecciones 2027</span><h3>PAN y PRI registran coalición “Unidos por Durango”</h3><p>Ambos partidos solicitaron ante el IEPC el registro de su coalición para renovar el Congreso local en 2026-2027: el PAN encabezaría 5 distritos y el PRI 10 de los 15.</p><p class="source">Fuente: <span class="src-name">El Siglo de Durango</span> · <a href="https://www.elsiglodedurango.com.mx/noticia/2026/durango-tendra-coalicion-partidista.html" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article></section><section id="mexico" data-section><div class="sec-head"><span class="kicker">México</span><h2>🇲🇽 México</h2></div><p class="sec-intro">Actualización de ayer: Banxico ya decidió; y la expectativa oficial para 2027.</p><article class="card" data-search="banxico tasa 6.25 inflacion heath"><span class="tag">México · Banxico</span><h3>Actualización: Banxico mantuvo la tasa en 6.25%</h3><p>Ayer te contamos que decidía a las 13:00; el resultado fue pausa en 6.25%, 4 votos contra 1 (Heath votó por subir a 6.50% en su última reunión). Banxico anticipa mantenerla así “por un tiempo prolongado” y subió su pronóstico de inflación del cuarto trimestre a 4%.</p><p class="source">Fuente: <span class="src-name">Expansión</span> · <a href="https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026?_amp=true" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="sheinbaum economia 2027 aranceles tmec"><span class="tag">México · Economía</span><h3>Sheinbaum anticipa aceleración económica en 2027</h3><p>La presidenta espera cerrar 2026 cerca de 2% de crecimiento y un 2027 mejor, por inversión pública y privada, mientras busca un “acuerdo global” con Estados Unidos para reducir aranceles y evitar nuevos gravámenes.</p><p class="source">Fuente: <span class="src-name">Infobae / EFE</span> · <a href="https://www.infobae.com/america/agencias/2026/12/17/sheinbaum-anticipa-una-aceleracion-economica-en-mexico-en-2027/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article></section><section id="mundo" data-section><div class="sec-head"><span class="kicker">Internacional</span><h2>🌎 Internacional</h2></div><p class="sec-intro">El Papa y una audiencia que no se veía desde 2014.</p><article class="card" data-search="papa leon xiv polonia vaticano"><span class="tag">Internacional · Religión</span><h3>León XIV a obispos polacos: “construir la unidad, construir puentes”</h3><p>El Papa recibió ayer en el Vaticano a los líderes de la Conferencia Episcopal Polaca; hablaron de las divisiones del país, la ayuda a Ucrania y la necesidad de reconciliación.</p><p class="source">Fuente: <span class="src-name">Vatican News</span> · <a href="https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-se-reune-con-obispos-polacos-construir-la-unidad.html" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="papa juan carlos vaticano audiencia"><span class="tag">Internacional · Religión</span><h3>León XIV recibirá mañana a Juan Carlos I en el Vaticano</h3><p>El rey emérito español será recibido este sábado en audiencia privada; será su primer encuentro con un papa desde su abdicación en junio de 2014.</p><p class="source">Fuente: <span class="src-name">Infobae / EFE</span> · <a href="https://www.infobae.com/america/agencias/2026/12/17/el-papa-recibira-al-rey-emerito-espanol-en-audiencia-en-el-vaticano-el-proximo-sabado/?outputType=amp-type" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article></section><section id="deportes" data-section><div class="sec-head"><span class="kicker">NFL · Real Madrid · Chivas</span><h2>⚽ Deportes</h2></div><p class="sec-intro">Cowboys al borde, Madrid a octavos y Chivas planea refuerzos.</p><article class="card" data-search="cowboys dallas rams nfl playoffs"><span class="tag">Deportes · NFL · Cowboys</span><h3>Cowboys podrían quedar fuera de playoffs este domingo ante Rams</h3><p>Dallas (5-8) visita a Los Angeles Rams el domingo 20 a las 15:25 h, tiempo del centro, por Canal Nu9ve. Quedaría eliminado si pierde y los Giants vencen a los Browns.</p><p class="source">Fuente: <span class="src-name">El Imparcial</span> · <a href="https://www.elimparcial.com/deporte/2026/12/17/cowboys-podrian-quedar-fuera-de-los-playoffs-este-domingo-ante-rams-a-que-hora-y-donde-ver-el-juego-de-la-semana-15/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="real madrid avila copa del rey vinicius"><span class="tag">Deportes · Real Madrid</span><h3>Actualización: Real Madrid ganó 1-3 al Ávila y está en octavos de Copa</h3><p>Ayer era la convocatoria; hoy ya hay resultado: goles de Dumfries, Carlos Espí y Vinícius para clasificar a octavos de la Copa del Rey. Hoy viernes se sortea el siguiente rival.</p><p class="source">Fuente: <span class="src-name">ESPN</span> · <a href="https://www.espn.cl/futbol/espana/nota/_/id/17652129/real-madrid-derroto-a-real-avila-y-avanzo-a-octavos-de-final-de-la-copa-del-rey" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="chivas refuerzos clausura 2027 milito"><span class="tag">Deportes · Chivas</span><h3>Chivas evalúa cinco refuerzos para el Clausura 2027</h3><p>Tras perder la final ante Cruz Azul, el Guadalajara mira defensa central, contención y ataque: suenan Everardo López, Eduardo Águila, Iván Tona, Alí Ávila y Tahiel Jiménez, sin acuerdos oficiales. Debuta el 9 de enero en Tijuana.</p><p class="source">Fuente: <span class="src-name">TV Azteca</span> · <a href="https://www.tvazteca.com/aztecadeportes/liga-mx/refuerzos-chivas-clausura-2027-los-5-jugadores-que-suenan-para-olvidar-la-final/?outputType=amp" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article></section><section id="cine" data-section><div class="sec-head"><span class="kicker">Cine y cultura</span><h2>🎬 Cine y cultura</h2></div><p class="sec-intro">El fin de semana de cine más grande del año.</p><article class="card" data-search="cine avengers doomsday dune estrenos"><span class="tag">Cine · Estrenos</span><h3>Hoy llegan Avengers: Doomsday y Dune: Parte tres</h3><p>Los dos estrenos gigantes del 18 de diciembre acaparan salas: los Russo vuelven con Robert Downey Jr. como Doctor Doom y Villeneuve cierra su trilogía de Dune con Chalamet, Zendaya y Florence Pugh. Revisa horarios en tu cine de Durango.</p><p class="source">Fuente: <span class="src-name">Espinof</span> · <a href="https://www.espinof.com/estrenos/solo-helen-mirren-tiene-ovarios-para-enfrentarse-al-fenomeno-dunesday/amp" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article></section><section id="viernes" data-section><div class="sec-head"><span class="kicker">Solo los viernes</span><h2>🗓️ Secciones de viernes</h2></div><p class="sec-intro">Vencimiento, trámite y lo mejor de la semana fiscal.</p><article class="card" data-search="vencimiento diot aguinaldo infonavit imss diciembre"><span class="tag">Viernes · Vencimiento de la semana</span><h3>Semana siguiente: aguinaldo antes del 20 y DIOT el 31</h3><p>Lo inmediato: aguinaldo pagado antes del domingo 20 de diciembre (patrones). Y aunque el SAT esté de vacaciones, la DIOT de noviembre vence el jueves 31 de diciembre para quienes deben presentarla, y ese día cierra el ejercicio 2026. El bimestre noviembre-diciembre del Infonavit y las cuotas IMSS de diciembre vencen el 18 de enero de 2027.</p><p class="source">Fuente: <span class="src-name">Siempre al Día</span> · <a href="https://siemprealdia.co/mexico/fiscal/obligaciones-fiscales-en-diciembre/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="tramite opinion cumplimiento sat 32-d"><span class="tag">Viernes · Trámite de la semana</span><h3>Cómo sacar la opinión de cumplimiento del SAT</h3><p>Gratis y al momento: entra al portal del SAT, ruta Trámites y servicios → Más trámites y servicios → Constancias, devoluciones y notificaciones → Opinión del cumplimiento; elige persona física o tu empresa, identifícate con RFC y Contraseña o e.firma, y descarga el PDF. La positiva vale 30 días naturales; si sale negativa, se aclara con la ficha 27/CFF.</p><p class="source">Fuente: <span class="src-name">STASSC Contabilidad</span> · <a href="https://contabilidad.stassc.com.mx/guias/opinion-de-cumplimiento/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="lo mejor semana fiscal jornada sat icsoe"><span class="tag">Viernes · Lo mejor de la semana</span><h3>Lo mejor de la semana fiscal, en tres puntos</h3><p>1) Registro electrónico de jornada: ya es obligación publicada en el DOF el 16 de diciembre, exigible desde el 1 de enero de 2027. 2) Vacaciones del SAT del 18 de diciembre al 4 de enero, sin recorrer declaraciones ni pagos. 3) Nuevo Aviso de Actualización del IMSS en el ICSOE para contratos REPSE, para usarse en la informativa de enero.</p><p class="source">Fuente: <span class="src-name">Radar Contable</span> · <a href="https://radarcontable.mx/noticias/quinta-modificacion-rmf-2026-vacaciones-sat-dof-17-diciembre/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="libro semana olvido que seremos abad faciolince"><span class="tag">Viernes · Libro de la semana</span><h3>Libro de la semana: El olvido que seremos, de Héctor Abad Faciolince</h3><p>Memoria y novela a la vez: el hijo reconstruye la vida de su padre, Héctor Abad Gómez, médico y defensor de derechos humanos asesinado en Medellín en 1987. Tierno, luminoso y devastador al final; de esos libros que se quedan. Se consigue en librerías y en edición de Alfaguara.</p><p class="source">Fuente: <span class="src-name">La Torre del Virrey (reseña)</span> · <a href="https://revista.latorredelvirrey.es/LTV/article/download/259/229" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article><article class="card" data-search="fin semana durango desfile macroposada villa navidena fenadu"><span class="tag">Viernes · Fin de semana en Durango</span><h3>Fin de semana en Durango: desfile hoy, macroposadas sábado y domingo</h3><p>Hoy viernes 18, 19:00 h: Gran Desfile Navideño por la av. 20 de Noviembre, más de 30 carros alegóricos. Sábado 19, 17:30 h: macroposada junto al Lago de los Patos, Parque Guadiana. Domingo 20, 17:30 h: macroposada e inauguración de la Villa Navideña en el Parque de la Vida (abierta hasta el 6 de enero, 17:00 a 22:00 h). Nacimiento en la Fenadu de 16:00 a 23:00 h y Feria Navideña con pista de hielo gratuita.</p><p class="source">Fuente: <span class="src-name">Municipio de Durango</span> · <a href="https://www.municipiodurango.gob.mx/index.php/2026/12/17/llega-el-gran-desfile-donde-las-historias-se-encuentran-tono-ochoa/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p></article></section><section id="deepdive" data-section><div class="sec-head"><span class="kicker">Lo que pediste</span><h2>🔎 Deep dive especial</h2></div><p class="sec-intro">Pediste: “vacaciones sat diciembre 2026”. Aquí va a fondo.</p>
+<article class="card deepdive" data-search="deep dive vacaciones sat diciembre plazos diot"><span class="tag">Deep dive · SAT</span><h3>Vacaciones del SAT: del 18 de diciembre al 4 de enero, qué se pausa y qué no</h3>
+<p><strong>Las fechas, oficiales:</strong> la Quinta Resolución de Modificaciones a la RMF 2026, publicada en el DOF el 17 de diciembre, adicionó la fracción IV a la regla 2.1.6: el segundo periodo general de vacaciones de 2026 va del 18 de diciembre de 2026 al 4 de enero de 2027. El cómputo de plazos se reanuda el 5 de enero.</p>
+<p class="source">Fuente: <span class="src-name">Radar Contable</span> · <a href="https://radarcontable.mx/noticias/quinta-modificacion-rmf-2026-vacaciones-sat-dof-17-diciembre/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p>
+<p><strong>Qué se pausa:</strong> por el artículo 12 del Código Fiscal, esos días no cuentan en los plazos fijados en días ante el SAT: requerimientos, revisiones, aclaraciones, devoluciones y el recurso de revocación (30 días) no avanzan en el receso.</p>
+<p class="source">Fuente: <span class="src-name">Bloomberg Línea</span> · <a href="https://www.bloomberglinea.com/latinoamerica/mexico/vacaciones-del-sat-en-diciembre-de-2026-que-se-sabe-de-las-fechas-y-que-tramites-puedes-hacer/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p>
+<p><strong>Qué NO se pausa:</strong> declaraciones y pagos mantienen su fecha. La DIOT de noviembre vence el 31 de diciembre y el ejercicio cierra ese día, aunque el SAT esté de vacaciones. No es una prórroga.</p>
+<p class="source">Fuente: <span class="src-name">Radar Contable</span> · <a href="https://radarcontable.mx/noticias/quinta-modificacion-rmf-2026-vacaciones-sat-dof-17-diciembre/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p>
+<p><strong>Atención presencial:</strong> las oficinas atenderán con cita previa en el periodo, lunes a jueves 9:00 a 16:00 h y viernes 9:00 a 15:00 h; sin atención el 25 de diciembre ni el 1 de enero. Los trámites en línea del portal y SAT ID siguen disponibles. Ojo: IMSS, Infonavit y el Tribunal Fiscal tienen sus propios calendarios; esta regla es solo del SAT.</p>
+<p class="source">Fuente: <span class="src-name">Bloomberg Línea</span> · <a href="https://www.bloomberglinea.com/latinoamerica/mexico/vacaciones-del-sat-en-diciembre-de-2026-que-se-sabe-de-las-fechas-y-que-tramites-puedes-hacer/" target="_blank" rel="noopener noreferrer">Leer la nota</a></p>
+</article></section>
+<p class="empty" id="empty">No encontré notas con esa búsqueda en el brief de hoy. Prueba con “SAT”, “gasolineras”, “Durango”, “Cowboys” o “Chivas”.</p>
+<section class="deepdive-cta" aria-label="Pedir un deep dive para mañana"><h2>¿Quieres un deep dive mañana?</h2><p>Si quieres que mañana investigue a fondo algún tema en especial, pídelo aquí. Solo se usa para la edición de mañana, no queda fijo.</p><a class="deepdive-cta-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSedMsOziXuX5LGD3BWOFRJ3V9zwi8lyDeEELaXWipfJ5kejBQ/viewform" target="_blank" rel="noopener noreferrer">Pedir un deep dive para mañana</a></section>
+</main></div></div>
+<script>
+(function(){
+  document.querySelectorAll('table').forEach(function(t){
+    if(t.parentElement && (t.parentElement.classList.contains('table-wrap') || t.parentElement.classList.contains('table-scroll'))) return;
+    var w=document.createElement('div'); w.className='table-wrap'; w.setAttribute('tabindex','0'); w.setAttribute('aria-label','Tabla con desplazamiento horizontal');
+    t.parentNode.insertBefore(w,t); w.appendChild(t);
+  });
+  var sidebarToggle=document.getElementById('sidebarToggle');
+  var sidebar=document.getElementById('sidebar');
+  var sidebarClose=document.getElementById('sidebarClose');
+  var sectionsNav=document.getElementById('sectionsNav');
+  function isDesktopSidebar(){ return window.matchMedia('(min-width: 1024px)').matches; }
+  function closeSidebar(){
+    if(!sidebar||!sidebarToggle) return;
+    sidebar.classList.remove('is-open');
+    sidebarToggle.setAttribute('aria-expanded','false');
+  }
+  function syncSidebar(){
+    if(isDesktopSidebar()){ closeSidebar(); }
+  }
+  if(sidebarToggle&&sidebar){
+    sidebarToggle.addEventListener('click',function(){
+      var open=sidebar.classList.toggle('is-open');
+      sidebarToggle.setAttribute('aria-expanded', open?'true':'false');
+      if(open){ var inp=document.getElementById('q'); if(inp) inp.focus(); }
+    });
+  }
+  if(sidebarClose){ sidebarClose.addEventListener('click',function(){ closeSidebar(); if(sidebarToggle) sidebarToggle.focus(); }); }
+  if(sectionsNav){
+    sectionsNav.addEventListener('click',function(e){
+      if(e.target.closest('a') && !isDesktopSidebar()){ closeSidebar(); }
+    });
+  }
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !isDesktopSidebar()) closeSidebar(); });
+  window.addEventListener('resize',syncSidebar);
+  var q = document.getElementById('q');
+  var empty = document.getElementById('empty');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card, .deepdive'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('[data-section]'));
+  function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+  q.addEventListener('input', function(){
+    var term = norm(q.value.trim());
+    var visible = 0;
+    cards.forEach(function(c){
+      var hay = norm(c.textContent + ' ' + (c.getAttribute('data-search')||''));
+      var show = !term || hay.indexOf(term) !== -1;
+      c.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    sections.forEach(function(s){
+      var any = s.querySelectorAll('.card:not(.hidden), .deepdive:not(.hidden)').length > 0;
+      s.classList.toggle('hidden', !!term && !any);
+    });
+    empty.style.display = (term && visible === 0) ? 'block' : 'none';
+  });
+  var fontBtn = document.getElementById('fontBtn');
+  fontBtn.addEventListener('click', function(){
+    var on = document.body.classList.toggle('large');
+    fontBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    fontBtn.textContent = on ? 'A− Letra normal' : 'A+ Letra grande';
+  });
+
+  var audio = document.getElementById('briefAudio');
+  var playBtn = document.getElementById('audioPlayBtn');
+  var progress = document.getElementById('audioProgress');
+  var currentEl = document.getElementById('audioCurrent');
+  var durationEl = document.getElementById('audioDuration');
+  var labelEl = document.getElementById('audioLabel');
+  function fmt(t){
+    if(!isFinite(t) || t < 0) return '--:--';
+    var m = Math.floor(t/60), s = Math.floor(t%60);
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+  if(audio && playBtn){
+    audio.addEventListener('loadedmetadata', function(){
+      durationEl.textContent = fmt(audio.duration);
+      if(isFinite(audio.duration) && audio.duration > 0) progress.max = audio.duration;
+    });
+    audio.addEventListener('timeupdate', function(){
+      if(isFinite(audio.duration) && audio.duration > 0){
+        progress.value = audio.currentTime;
+        progress.max = audio.duration;
+      }
+      currentEl.textContent = fmt(audio.currentTime);
+    });
+    audio.addEventListener('play', function(){
+      playBtn.classList.add('is-playing');
+      playBtn.setAttribute('aria-pressed','true');
+      playBtn.setAttribute('aria-label','Pausar el resumen en audio');
+      labelEl.innerHTML = '⏸ Escuchando el resumen… <span>· Toca de nuevo para pausar</span>';
+    });
+    audio.addEventListener('pause', function(){
+      playBtn.classList.remove('is-playing');
+      playBtn.setAttribute('aria-pressed','false');
+      playBtn.setAttribute('aria-label','Reproducir el resumen en audio');
+      if(!audio.ended) labelEl.innerHTML = '▶ Reproducir resumen <span>· Viernes 18 de diciembre de 2026 · 1:56</span>';
+    });
+    audio.addEventListener('ended', function(){
+      playBtn.classList.remove('is-playing');
+      playBtn.setAttribute('aria-pressed','false');
+      playBtn.setAttribute('aria-label','Volver a reproducir el resumen en audio');
+      labelEl.innerHTML = '↺ Volver a escuchar <span>· Viernes 18 de diciembre de 2026 · 1:56</span>';
+      progress.value = 0;
+      currentEl.textContent = '0:00';
+    });
+    playBtn.addEventListener('click', function(){
+      if(audio.paused || audio.ended){
+        if(!audio.getAttribute('src')){
+          var ds = audio.getAttribute('data-audio-src');
+          if(ds) audio.src = ds;
+        }
+        var p = audio.play();
+        if(p && p.catch) p.catch(function(){});
+      } else {
+        audio.pause();
+      }
+    });
+    progress.addEventListener('input', function(){
+      var v = parseFloat(progress.value);
+      if(isFinite(v)) audio.currentTime = v;
+    });
+  }
+})();
+</script>
+</body>
+</html>
+
+</body>
+</html>
