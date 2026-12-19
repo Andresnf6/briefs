@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light"/>
 <meta name="theme-color" content="#FFFFFF"/>
 <link rel="icon" href="data:,"/>
-<title>Brief Diario de IA — Viernes 18 de diciembre de 2026</title>
+<title>Brief Diario de IA — Sábado 19 de diciembre de 2026</title>
 <style>
 :root{color-scheme:light;--bg:#FFFFFF;--bg2:#F0F0F0;--panel:#FFFFFF;--panel2:#F0F0F0;--ink:#363737;--muted:#868787;--line:#E6E6E6;--green:#363737;--green2:#363737;--amber:#868787;--aws:#363737;--aws-bg:#F0F0F0;--red:#FF0000;--blue:#363737;--chip:#F0F0F0;--accent:#FF0000}
 *{box-sizing:border-box}html{background:#FFFFFF;scroll-behavior:smooth;scrollbar-gutter:stable}
@@ -237,53 +237,41 @@ thead th{font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.08em
 }
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 
-/* === Gráfica de la semana === */
-.chart{margin:16px 0;padding:20px;border:1px solid #E6E6E6;background:#FFFFFF}
-.chart-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:18px}
-.chart-stat b{display:block;font-size:clamp(28px,4vw,42px);line-height:1;font-weight:700;color:#363737}
-.chart-stat span{display:block;margin-top:6px;font-size:13px;line-height:1.4;color:#868787}
-.chart-bar{display:flex;height:26px;width:100%;border:1px solid #E6E6E6;overflow:hidden}
-.chart-bar-free{background:#FF0000;height:100%}
-.chart-bar-paid{background:#E6E6E6;height:100%}
-.chart-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px;font-size:13px;color:#363737}
-.chart-legend .sw{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border:1px solid #E6E6E6}
-.chart-legend .sw-free{background:#FF0000}
-.chart-legend .sw-paid{background:#E6E6E6}
-.chart-credit{margin:14px 0 0;font-size:12px;color:#868787;line-height:1.4}
-@media(max-width:640px){.chart{padding:16px}.chart-stats{grid-template-columns:1fr;gap:12px}}
+
 </style>
 </head>
 <body>
 <div id="progress"></div>
 <div class="wrap">
-  <div class="topbar"><span><strong>Brief Diario de IA</strong> &nbsp;·&nbsp; Edición matutina</span><span class="pill">Para Andres · Finvivir</span></div>
+  <div class="topbar"><span><strong>Brief Diario de IA</strong> &nbsp;·&nbsp; Edición especial de sábado</span><span class="pill">Para Andres · Finvivir</span></div>
 
   <header class="masthead">
-    <div style="font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:var(--green)">Viernes 18 de diciembre de 2026 · 7:00 AM · Ciudad de México</div>
-    <h1>Banxico cierra 2026 sin recorte, AWS Quick ya edita dashboards conversando y OpenAI supera 1,200 millones de usuarios semanales.</h1>
-    <p class="dek">Banxico mantuvo la tasa en 6.25% y subió su previsión de inflación, sin alivio de fondeo para Finvivir, mientras Colombia decide hoy si sostiene su tasa en 12.25%. AWS Quick Sight ya permite crear y editar dashboards conversando con la IA, con controles antes de publicar cifras. OpenAI suma 1,200 millones de usuarios semanales y evalúa salir a bolsa en primavera de 2027. En ciberseguridad, agentes ofensivos explotaron NemesIIS hasta alcanzar al Departamento de Justicia de EE. UU., y Google y Palo Alto responden con defensa pensada para agentes. Y por ser viernes: Lovable crea apps nativas desde un prompt, la gráfica de la semana y Gartner ve agentes autónomos en 40% de las empresas en 2028.</p>
-    <div class="meta"><span>⏱ Lectura: 12 minutos</span><span>10 secciones · 24 notas</span><span>Fuente debajo de cada noticia</span><span>Próxima edición: lunes 21 dic, 7:00</span></div>
+    <div style="font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:var(--green)">Sábado 19 de diciembre de 2026 · 7:00 AM · Ciudad de México</div>
+    <h1>Anthropic cierra arriba de US$2 billones, viernes de modelos nuevos y Colombia sube su tasa a 12.5%.</h1>
+    <p class="dek">Anthropic cerró el viernes con un valor de mercado de US$2.07 billones, antes de entrar al Nasdaq-100 el 21 de diciembre, y anunció que su próximo Opus bloqueará la investigación de preentrenamiento de LLM. Google, OpenAI y Meta lanzaron modelos el mismo día: Gemini Helium, GPT-Live-1.2 con video en vivo y Muse Glimmer 1.5 abierto para una sola GPU. En la región, Colombia subió su tasa a 12.5% y Perú transfirió S/176 millones para garantías de créditos MYPE ante El Niño. Esta es una edición especial de sábado, de prueba de publicación automática; la regla sigue siendo de lunes a viernes.</p>
+    <div class="meta"><span>⏱ Lectura: 10 minutos</span><span>7 secciones · 17 notas</span><span>Fuente debajo de cada noticia</span><span>Edición especial de sábado · Próxima edición: lunes 21 dic, 7:00</span></div>
   </header>
 
   <div class="hero-grid">
     <div class="essential">
       <h2>Lo esencial en 60 segundos</h2>
       <ol>
-        <li>Banxico mantuvo la tasa en 6.25% y subió su previsión de inflación: sin alivio de fondeo para Finvivir.</li>
-        <li>AWS Quick ya crea y edita dashboards conversando con la IA, con controles antes de publicar cifras.</li>
-        <li>OpenAI: 1,200 millones de usuarios semanales y posible IPO en primavera de 2027.</li>
-        <li>Ciberseguridad: agentes ofensivos explotaron NemesIIS; Google y Palo Alto responden con defensa para agentes.</li>
-        <li>Viernes: Lovable crea apps nativas desde un prompt; Gartner ve agentes en 40% de empresas en 2028.</li>
+        <li>Anthropic cerró el viernes arriba de US$2 billones (trillones en inglés) de valor de mercado por primera vez: +12.78% a US$155.07, US$2.07 billones, antes de entrar al Nasdaq-100 el 21 de diciembre.</li>
+        <li>Viernes de modelos: Google lanzó Gemini Helium (US$1.50/US$7.50 por millón de tokens), OpenAI GPT-Live-1.2 con video en vivo, y Meta Muse Glimmer 1.5 abierto de 30 mil millones de parámetros para una sola GPU.</li>
+        <li>Anthropic bloqueará en su próximo Opus la investigación de preentrenamiento de LLM y retrasó su siguiente entrenamiento mayor al menos seis semanas; no bloquea modelos financieros ni antifraude.</li>
+        <li>Actualización Colombia: el Banco de la República subió la tasa 25 pb a 12.5% (ayer estaba pendiente la decisión); Perú transfirió S/176 millones para garantías de créditos MYPE ante El Niño.</li>
+        <li>Ciberseguridad: 15 de 22 vulnerabilidades agregadas por CISA el 16 de diciembre aparecen en campañas con agentes de IA.</li>
       </ol>
       <button class="copybtn" id="copyBtn" style="background:#fff;color:#0a4f3a;border-color:#fff;margin-top:14px">Copiar este resumen</button>
     </div>
     <div class="kpis">
       <h3>Cifras del día</h3>
-      <div class="kpi"><div><b>6.25%</b><p>Tasa de Banxico, sin recorte al cierre de 2026</p></div></div>
-      <div class="kpi"><div><b>1,200 M</b><p>Usuarios semanales de OpenAI</p></div></div>
-      <div class="kpi"><div><b>94%</b><p>Menos esfuerzo de ingeniería en Renesas con agentes</p></div></div>
-      <div class="kpi"><div><b>US$500 M+</b><p>Ingresos extra de Reckitt con IA comercial</p></div></div>
-      <div class="kpi"><div><b>40%</b><p>Empresas con agentes en 2028, según Gartner</p></div></div>
+      <div class="kpi"><div><b>US$2.07 billones</b><p>Valor de Anthropic (+12.78%)</p></div></div>
+      <div class="kpi"><div><b>US$1.50/US$7.50</b><p>Precio de Gemini Helium por millón de tokens</p></div></div>
+      <div class="kpi"><div><b>43%</b><p>De veces que investigadores de OpenAI no supieron qué hizo Codex</p></div></div>
+      <div class="kpi"><div><b>12.5%</b><p>Tasa de Colombia</p></div></div>
+      <div class="kpi"><div><b>S/176 millones</b><p>En Perú para MYPE</p></div></div>
+      <div class="kpi"><div><b>65%</b><p>De peruanos sin financiamiento formal</p></div></div>
     </div>
   </div>
 
@@ -295,16 +283,16 @@ thead th{font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.08em
     <div>
       <h2>Escuchar el brief</h2>
       <p>Si no quieres leerlo todo, aquí te dejo la versión en audio, es un resumen.</p>
-      <div class="audio-meta">Viernes 18 de diciembre de 2026 &nbsp;·&nbsp; 3 min 06 seg &nbsp;·&nbsp; Se reproduce aquí, sin descargar nada</div>
+      <div class="audio-meta">Sábado 19 de diciembre de 2026 &nbsp;·&nbsp; 3 min 12 seg &nbsp;·&nbsp; Se reproduce aquí, sin descargar nada</div>
     </div>
     <div class="audio-controls">
-      <audio id="briefAudio" preload="none" controls controlsList="nodownload" data-audio-src="assets/brief-2026-12-18-voz.mp3">
+      <audio id="briefAudio" preload="none" controls controlsList="nodownload" data-audio-src="assets/brief-2026-12-19-voz.mp3">
         Tu navegador no puede reproducir el audio aquí.
       </audio>
       <div class="audio-progress-wrap" aria-hidden="true">
         <span id="audioCurrent">0:00</span>
         <div class="audio-progress" id="audioProgress"><div class="audio-progress-bar" id="audioProgressBar"></div></div>
-        <span>3:06</span>
+        <span>3:12</span>
       </div>
     </div>
   </section>
@@ -325,11 +313,8 @@ thead th{font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.08em
         <button class="chipbtn" data-go="lanzamientos">Lanzamientos</button>
         <button class="chipbtn" data-go="finanzas">Finanzas</button>
         <button class="chipbtn" data-go="ciber">Ciberseguridad</button>
-        <button class="chipbtn" data-go="aws">AWS · Quick</button>
+        <button class="chipbtn" data-go="aws">AWS · Capítulo clave</button>
         <button class="chipbtn" data-go="finvivir">Finvivir · 5 países</button>
-        <button class="chipbtn" data-go="herramienta">Herramienta de la semana</button>
-        <button class="chipbtn" data-go="grafica">Gráfica de la semana</button>
-        <button class="chipbtn" data-go="gartner">Gartner</button>
       </div>
     </div>
     <div class="sidebar-block">
@@ -348,255 +333,175 @@ thead th{font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.08em
   <div class="layout">
   <main>
     <section id="casos">
-      <div class="sec-head"><span class="sec-num">01</span><div><h2>Casos de éxito</h2><p>Reckitt suma más de US$500 millones con IA comercial, Renesas recorta 94% el esfuerzo de ingeniería con agentes y dos encuestas miden expectativas y percepción de retorno.</p></div></div>
+      <div class="sec-head"><span class="sec-num">01</span><div><h2>Casos de éxito</h2><p>Nasuni pone agentes en manos de 600 empleados, Accenture reporta 50-60% más productividad de desarrollo y Google Cloud muestra retorno en producción con Monzo y Vodafone.</p></div></div>
       <div class="cards">
-        <article class="card" data-search="reckitt mckinsey ia comercial precios sonar kpn agentes llamadas productividad">
-          <span class="tag money">Reckitt · Sonar · KPN · McKinsey</span>
-          <h3>Reckitt suma más de US$500 millones con IA comercial; Sonar gana 50-80% en desarrollo</h3>
-          <div class="metric">US$500 M+ <small>adicionales en Reckitt · 35 mercados, 95% de ingresos netos</small></div>
-          <p>Según el análisis 2026 de McKinsey, Reckitt desplegó planeación comercial y precios con IA en 35 mercados (95% de sus ingresos netos), capacitó a 750 empleados y generó más de US$500 millones adicionales. Sonar rediseñó su ciclo de desarrollo con agentes y ganó 50-80% de productividad en construcción; KPN apunta a que los agentes atiendan 10-20% de las llamadas en 2027.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://ftradar.com/en/news/mckinsey-report-how-five-companies-captured-scaled-ai-revenue-and-roi-in-2026" target="_blank" rel="noopener">FT Radar</a></div>
+        <article class="card" data-search="nasuni agentes cobranza cuentas por cobrar resilio dryviq ai activate cfo retorno">
+          <span class="tag money">Nasuni · Agentes · Retorno</span>
+          <h3>Nasuni: agentes en 600 empleados, US$60,000 de ahorro anual y meta de US$3 por cada US$1 en IA</h3>
+          <div class="metric">US$60,000 <small>de ahorro anual con una app interna de ~US$50/mes</small></div>
+          <p>Tras 45 días de planeación con seguridad y gobierno desde el inicio, Nasuni lleva un año de adopción agéntica: su app interna de cobranza de cuentas por cobrar cuesta unos US$50 al mes y ahorra unos US$60,000 al año frente a la solución comprada. Los agentes también apoyaron las adquisiciones de Resilio (marzo de 2026) y DryvIQ (agosto de 2026) y el producto AI Activate. La meta acordada con el CFO es US$3 de retorno por cada US$1 en IA, sin que la plantilla crezca al mismo ritmo.</p>
+          <div class="source">Fuente: <a href="https://www.aib.vote/en/news/nasuni-agentic-ai-adoption-45-day-plan" target="_blank" rel="noopener">AIB</a></div>
         </article>
-        <article class="card" data-search="renesas cadence agentes ingenieria horas rtl automotriz">
-          <span class="tag money">Renesas · Cadence · Agentes</span>
-          <h3>Renesas reduce 94% el esfuerzo de ingeniería con agentes de Cadence</h3>
-          <div class="metric">-94% <small>de 6,153 a 398 horas en 119 casos y 8 departamentos</small></div>
-          <p>En 119 casos en 8 departamentos, el esfuerzo bajó de 6,153 a 398 horas (-94%); 91 casos lograron reducciones de 80% o más y una actualización RTL tomó menos de 30 minutos frente a 2-3 días. Es una evaluación de Renesas reportada por Cadence, no impacto auditado.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.businesswire.com/news/home/20261216560266/en/Cadence-Agentic-AI-Delivers-Major-Engineering-Productivity-Gains-for-Renesas-Automotive-Designs" target="_blank" rel="noopener">Business Wire</a></div>
+        <article class="card" data-search="accenture agentes productividad desarrollo precio fijo bookings margen bruto inversionistas">
+          <span class="tag money">Accenture · Agentes · Precio fijo</span>
+          <h3>Accenture: 22 agentes elevan 50-60% la productividad de desarrollo, y parte se devuelve al cliente en precio</h3>
+          <div class="metric">50-60% <small>más productividad de desarrollo, según la empresa</small></div>
+          <p>Accenture lo dijo a inversionistas en su llamada del 17 de diciembre, sin metodología ni línea base publicada: es una cifra de proveedor. Más de 65% de sus bookings son a precio fijo y su guía fiscal 2027 ya asume productividad que entrega a los clientes; sus ingresos fueron de US$19.44 mil millones (+5% en moneda local), con margen bruto de 33.1%, plano.</p>
+          <div class="why"><b>Lectura:</b> la ganancia existe, pero se negocia en el contrato.</div>
+          <div class="source">Fuente: <a href="https://hikariblue.com/newsroom/2026-12-18-accenture-22-ai-agents-50-60-percent-productivity-fixed-price-give-back" target="_blank" rel="noopener">Hikari Blue</a></div>
         </article>
-        <article class="card" data-search="wipro encuesta empresas ia expectativas presupuesto 2027 productividad barreras">
-          <span class="tag money">Wipro · Encuesta · 1,241 líderes</span>
-          <h3>72% de empresas dice que la IA cumplió o superó expectativas, pero solo 1 de 4 transformó procesos completos</h3>
-          <div class="metric">96% <small>aumentará su presupuesto de IA en 2027</small></div>
-          <p>Encuesta de Wipro a 1,241 líderes en 9 mercados: 96% aumentará su presupuesto de IA en 2027 y 59% ya desplegó IA en al menos una función; las mejoras más citadas son productividad (56%), decisiones (52%) y cliente (51%). Las principales barreras son seguridad/privacidad y habilidades, 40% cada una. Datos autorreportados.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://news.webindia123.com/news/Articles/Business/20261217/4534041.html" target="_blank" rel="noopener">Webindia123 / ANI</a></div>
-        </article>
-        <article class="card" data-search="google workspace harris poll pequenas empresas ingresos margenes lideres">
-          <span class="tag money">Google Workspace · Harris Poll · Pymes EE. UU.</span>
-          <h3>Pequeñas empresas de EE. UU.: 80% de líderes cree que la IA subió ingresos y márgenes</h3>
-          <figure class="note-img">
-            <img src="assets/img-google-harris-poll.webp" alt="Gráfica de Google Workspace y The Harris Poll sobre ingresos y márgenes en pequeñas empresas que usan IA" loading="lazy">
-            <figcaption>Crédito: Google Workspace / The Harris Poll.</figcaption>
-          </figure>
-          <div class="metric">80% <small>cree que subieron ingresos y 80% que subieron márgenes</small></div>
-          <p>Resultados del 17 dic (campo del 29 oct al 11 nov): Google Workspace/Harris Poll encuestó a 500 usuarios de IA en empresas de 1-99 empleados; entre 244 líderes, 80% cree que subieron los ingresos, 80% los márgenes y 73% ambos; 77% liberó tiempo para clientes. Es percepción de usuarios en una encuesta encargada por Google, no retorno medido.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.doitwithfriday.com/news/small-business-ai-revenue-google-harris-poll/" target="_blank" rel="noopener">Friday</a></div>
+        <article class="card wide" data-search="google cloud monzo fraude vodafone costos datos carwow legora roi produccion">
+          <span class="tag money">Google Cloud · Monzo · Vodafone</span>
+          <h3>Google Cloud muestra ROI en producción: Monzo detecta 2.9 veces más fraude y Vodafone recorta 30% costos de datos</h3>
+          <div class="metric">2.9× <small>más fraude detectado en Monzo, interanual</small></div>
+          <p>En su newsletter de diciembre de 2026, Google Cloud reúne diez despliegues en producción: Monzo detecta 2.9 veces más fraude interanual y redujo 63% el fraude de estafas laborales, mientras Vodafone recortó 30% el costo de sus pipelines de datos, duplicó la velocidad y bajó 90% el tiempo de migración. Carwow ahorra £2 millones al año en procesamiento de documentos y Legora supera 99% de exactitud de citas en 61 tareas legales.</p>
+          <div class="source">Fuente: <a href="https://www.efficientlyconnected.com/google-cloud-agentic-ai-enterprise-deployments/" target="_blank" rel="noopener">Efficiently Connected</a></div>
         </article>
       </div>
     </section>
 
     <section id="grandes">
-      <div class="sec-head"><span class="sec-num">02</span><div><h2>Grandes empresas</h2><p>Anthropic abre un catálogo de biología generado por agentes y ofrece hasta US$100 millones para validarlo, y Meta planea una versión empresarial de Muse para 2027.</p></div></div>
+      <div class="sec-head"><span class="sec-num">02</span><div><h2>Grandes empresas</h2><p>Anthropic pondrá freno a la investigación de IA con Claude y OpenAI se audita: sus investigadores no siempre saben qué hizo Codex.</p></div></div>
       <div class="cards">
-        <article class="card" data-search="anthropic claude conjectures biologia agentes genomica grants">
-          <span class="tag">Anthropic · Claude Conjectures</span>
-          <h3>Anthropic abre Claude Conjectures y ofrece hasta US$100 millones para validar biología generada por agentes</h3>
-          <div class="metric">US$100 M <small>para validar cientos de candidatos biológicos aún sin confirmar</small></div>
-          <p>Catálogo abierto de varios cientos de candidatos biológicos hallados por miles de agentes Claude en datos genómicos públicos en dos meses, aún sin confirmar. Cada proyecto aceptado recibe US$120,000 más US$100,000 en créditos Claude, con revisión desde enero; hay evidencia preliminar en 4 conjeturas.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/" target="_blank" rel="noopener">Reuters</a></div>
+        <article class="card" data-search="anthropic claude opus preentrenamiento llm sam mccandlish fable salvaguardas antifraude finvivir">
+          <span class="tag">Anthropic · Claude · Salvaguardas</span>
+          <h3>Anthropic pondrá freno a la investigación de IA con Claude: su próximo Opus bloqueará el preentrenamiento de LLM</h3>
+          <p>En un anuncio del 18 de diciembre, Sam McCandlish explicó que el próximo Opus bloqueará datos de preentrenamiento, tokenizadores, arquitecturas, optimizadores y escalamiento en todos los tamaños, con fallback visible a un modelo anterior. Desde Claude Fable 5.2, Anthropic entrena sus modelos públicos para mejorar más lento en eso, cerca del nivel de Opus 5.5; además retrasó su siguiente entrenamiento mayor al menos seis semanas y prueba una espera de 14 días, y apoya leyes con esperas de 60-90 días.</p>
+          <div class="why"><b>Relevante para Finvivir:</b> no bloquea código ni ML que no sea LLM, como modelos financieros, de recomendación o antifraude.</div>
+          <div class="source">Fuente: <a href="https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601" target="_blank" rel="noopener">Channel News Asia</a></div>
         </article>
-        <article class="card" data-search="meta muse enterprise empresas chris cox accenture deloitte ibm whatsapp finvivir">
-          <span class="tag">Meta · Muse for Enterprise</span>
-          <h3>Meta planea Muse for Enterprise para grandes corporaciones en el primer semestre de 2027</h3>
-          <p>Reuters, citando a The Information y un memo de Chris Cox, reporta una versión empresarial de Muse, una organización de ventas de IA y despliegues con Accenture, Deloitte e IBM. Es un plan reportado, no confirmado por Meta y sin precios: una señal de competencia empresarial en agentes y WhatsApp para Finvivir.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17/" target="_blank" rel="noopener">Reuters</a></div>
+        <article class="card" data-search="openai codex auditoria investigadores agentes mark chen seguridad gobernanza trazabilidad">
+          <span class="tag">OpenAI · Codex · Gobernanza</span>
+          <h3>OpenAI se audita: sus investigadores no supieron qué hizo Codex el 43% de las veces</h3>
+          <div class="metric">43% <small>del tiempo, el personal no supo qué hizo el agente</small></div>
+          <p>Un estudio interno de OpenAI sobre el uso de Codex encontró que las decisiones de diseño de investigación hechas por agentes subieron 16 veces de abril a noviembre, y que el personal estuvo inseguro de lo que el agente hizo el 43% del tiempo. Mark Chen retoma la supervisión directa de los equipos de seguridad.</p>
+          <div class="why"><b>Lectura:</b> gobernanza y trazabilidad de agentes antes de escalar.</div>
+          <div class="source">Fuente: <a href="https://sift.yasint.dev/2026-12-19.html" target="_blank" rel="noopener">Sift</a></div>
         </article>
       </div>
     </section>
 
     <section id="lanzamientos">
-      <div class="sec-head"><span class="sec-num">03</span><div><h2>Lanzamientos y novedades</h2><p>Claude estrena dictado por voz en casi cualquier app, Mistral libera modelos abiertos baratos, Cohere lanza agentes de código con gobierno central y Google DeepMind un modelo biomédico local.</p></div></div>
+      <div class="sec-head"><span class="sec-num">03</span><div><h2>Lanzamientos y novedades</h2><p>Viernes de modelos: Gemini Helium de Google, GPT-Live-1.2 de OpenAI con video en vivo y Muse Glimmer 1.5 abierto de Meta.</p></div></div>
       <div class="cards">
-        <article class="card" data-search="claude quick write dictado voz anthropic beta mac windows linux traduccion">
-          <span class="tag">Anthropic · Claude Quick Write</span>
-          <h3>Claude Quick Write: dictado y redacción por voz dentro de casi cualquier app</h3>
-          <p>Beta en Mac, Windows y Linux para planes Free a Ultra: no almacena el audio y guarda los dictados como texto. Incluye traducción en vivo en móvil para Pro/Max/Ultra, dictado en 60 idiomas y voz en 50.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/" target="_blank" rel="noopener">MacRumors</a></div>
+        <article class="card" data-search="google gemini helium hydrogen tokens precio api ai studio antigravity automationbench">
+          <span class="tag">Google · Gemini Helium</span>
+          <h3>Gemini Helium: mismo precio, más de 40% menos tokens de salida</h3>
+          <div class="metric">US$1.50/US$7.50 <small>por millón de tokens de entrada/salida · contexto de 1 millón</small></div>
+          <p>Lanzado el 18 de diciembre como sucesor de Gemini Hydrogen, Helium cuesta US$1.50 de entrada y US$7.50 de salida por millón de tokens, con contexto de 1 millón. Es hasta 30% más eficiente en costo en algunas tareas de código y 52% en AutomationBench v1.5, y está disponible en API, AI Studio, Antigravity y la app Gemini.</p>
+          <div class="source">Fuente: <a href="https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/" target="_blank" rel="noopener">SiliconANGLE</a></div>
         </article>
-        <article class="card" data-search="mistral 5 nano flash nvidia modelos abiertos tokens hugging face licencia">
-          <span class="tag">Mistral · Mistral 5 Nano y Flash</span>
-          <h3>Mistral 5 Nano y Flash, modelos abiertos coentrenados con NVIDIA, desde US$0.105 por millón de tokens</h3>
-          <figure class="note-img">
-            <img src="assets/img-mistral-5.jpg" alt="Gráfica de rendimiento de Mistral 5 Flash y Nano publicada por FoneArena" loading="lazy">
-            <figcaption>Crédito: Mistral, vía FoneArena.</figcaption>
-          </figure>
-          <div class="metric">US$0.105 <small>por millón de tokens de entrada en la API preview de Nano</small></div>
-          <p>Nano tiene 95 mil millones de parámetros totales y 7 mil millones activos, y corre en una GPU Hopper; Flash suma 422/24 mil millones y marca 40.4 en Artificial Analysis según Mistral. API preview: Nano US$0.105 entrada / US$0.30 salida; Flash US$0.21 / US$0.60. Pesos en Hugging Face con licencia modificada tipo MIT.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.fonearena.com/blog/498997/mistral-5-nano-flash.html" target="_blank" rel="noopener">FoneArena</a></div>
+        <article class="card" data-search="openai gpt-live chatgpt voz video en vivo full duplex camara pantalla api atencion clientes">
+          <span class="tag">OpenAI · GPT-Live-1.2</span>
+          <h3>GPT-Live-1.2: ChatGPT escucha, habla y ve video en vivo al mismo tiempo</h3>
+          <p>Es el nuevo modelo de voz por defecto en Plus, Pro, Business y Enterprise, con video full-duplex de cámara o pantalla en iOS y Android. También está en API para asistentes en tiempo real, como atención a clientes. OpenAI advierte que puede perder movimientos rápidos o leer mal texto pequeño.</p>
+          <div class="source">Fuente: <a href="https://tech-insider.org/new-ai-models-gemini-helium-gpt-live-1-2-muse-glimmer-1-5-december-18/" target="_blank" rel="noopener">Tech Insider</a></div>
         </article>
-        <article class="card" data-search="cohere north code agentes codigo gobierno seguridad pull request gasto auditoria">
-          <span class="tag">Cohere · North Code</span>
-          <h3>Cohere lanza North Code, agentes de código empresariales con gobierno central y revisión de seguridad por pull request</h3>
-          <figure class="note-img">
-            <img src="assets/img-cohere-north-code.png" alt="Imagen de Cohere para North Code, sus agentes de código empresariales" loading="lazy">
-            <figcaption>Crédito: Cohere.</figcaption>
-          </figure>
-          <p>Disponible en infraestructura dedicada, con nube propia y on-premises en 2027: permite aprobar modelos de cualquier proveedor, poner topes de gasto por persona o equipo y auditar cada llamada. En uso interno superó 3× a su herramienta previa y casi 9 de 10 seguían usándola a las 4 semanas. Sin precio público.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://cohere.com/blog/introducing-north-code" target="_blank" rel="noopener">Cohere</a></div>
-        </article>
-        <article class="card" data-search="google deepmind embeddinggemma biomedicine busqueda medica local modelo abierto">
-          <span class="tag">Google DeepMind · EmbeddingGemma</span>
-          <h3>Google DeepMind libera EmbeddingGemma for Biomedicine para búsqueda médica local, desde menos de 200 MB</h3>
-          <div class="metric">&lt;200 MB <small>builds locales sin API externa · 768 dimensiones</small></div>
-          <p>Mapea imágenes médicas, texto clínico y célula única a 768 dimensiones: la versión de texto tiene 270 millones de parámetros (~550 MB) y la de texto+imagen 440 millones (~880 MB), con builds de menos de 200 MB que corren localmente sin API externa. Google afirma superar los baselines en 32 de 33 benchmarks; sin reproducción independiente y no es diagnóstico.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.nextfor.ai/news/embeddinggemma-biomedicine-open-model" target="_blank" rel="noopener">NextFor.ai</a></div>
+        <article class="card wide" data-search="meta muse glimmer modelo abierto apache gpu local multimodal muse-inference agentes codigo">
+          <span class="tag">Meta · Muse Glimmer 1.5 · Abierto</span>
+          <h3>Muse Glimmer 1.5: modelo abierto de Meta de 30 mil millones de parámetros para una sola GPU</h3>
+          <div class="metric">30 mil millones <small>de parámetros · pesos abiertos Apache 2.0 · contexto de 1 millón de tokens</small></div>
+          <p>Es multimodal, con pesos abiertos bajo Apache 2.0 y contexto de 1 millón de tokens, y corre local en Mac o PC con una GPU de consumo, sin internet. Meta lo presenta como el mejor en su clase en agentes y código en ese hardware, e incluye el motor muse-inference.</p>
+          <div class="why"><b>Lectura:</b> IA local privada para tareas sensibles.</div>
+          <div class="source">Fuente: <a href="https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/" target="_blank" rel="noopener">SiliconANGLE</a></div>
         </article>
       </div>
     </section>
 
     <section id="finanzas">
-      <div class="sec-head"><span class="sec-num">04</span><div><h2>Finanzas</h2><p>OpenAI evalúa publicar su S-1 a finales de febrero y salir a bolsa en primavera, Micron cuadruplica ingresos pero cae tras el reporte y Wall Street repunta con Nvidia +11.9%.</p></div></div>
+      <div class="sec-head"><span class="sec-num">04</span><div><h2>Finanzas</h2><p>Anthropic cierra arriba de US$2 billones por primera vez, Physical Intelligence levanta US$1,500 millones y Databricks y Ramp captan miles de millones.</p></div></div>
       <div class="cards">
-        <article class="card" data-search="openai s-1 ipo bolsa primavera bancos linea revolvente rentabilidad">
-          <span class="tag money">OpenAI · IPO</span>
-          <h3>OpenAI evalúa publicar su S-1 a finales de febrero y salir a bolsa en primavera</h3>
-          <p>Los ejecutivos discuten publicar a finales de febrero de 2027 el S-1 confidencial presentado en junio, con IPO en primavera, aunque el calendario puede cambiar. Los bancos se resisten a ampliar la línea revolvente de US$5,200 millones sin usar, por dudas sobre la rentabilidad.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://biz.chosun.com/en/en-it/2026/12/17/NJGAYXE55NA7ZEAXZEANXC2QMM/" target="_blank" rel="noopener">CHOSUNBIZ</a></div>
+        <article class="card wide" data-search="anthropic valor mercado billones nasdaq-100 meta tsmc jpmorgan ingresos valuacion">
+          <span class="tag money">Anthropic · Nasdaq-100</span>
+          <h3>Anthropic cierra arriba de US$2 billones por primera vez y supera a Meta y TSMC</h3>
+          <div class="metric">US$2.07 billones <small>+12.78% el viernes, a US$155.07</small></div>
+          <p>El viernes 18, Anthropic subió 12.78% a US$155.07 y alcanzó un valor de US$2.07 billones, unos US$230 mil millones más en la sesión: es la séptima empresa listada del mundo y la octava en cerrar sobre US$2 billones en EE. UU. Entra al Nasdaq-100 antes de la apertura del 21 de diciembre, con una demanda pasiva estimada por JPMorgan de US$18.7-19 mil millones; sus ingresos fueron de US$16.3 mil millones en el primer semestre de 2026 y US$17 mil millones en el tercer trimestre. Analistas advierten una valuación exigente y compromisos de cómputo.</p>
+          <div class="source">Fuente: <a href="https://www.businesstoday.in/amp/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19" target="_blank" rel="noopener">Business Today</a></div>
         </article>
-        <article class="card" data-search="micron ingresos memoria ia eps guia accion resultados">
-          <span class="tag money">Micron · Resultados</span>
-          <h3>Micron cuadruplica ingresos por memoria para IA, pero la acción cae tras el reporte</h3>
-          <div class="metric">US$63,610 M <small>ingresos vs US$62,120 M esperados · EPS US$39.93</small></div>
-          <p>La guía para el siguiente trimestre es de US$68,000 millones, bajo las expectativas de más de US$70,000 millones; la acción cayó 9% en operaciones extendidas pese a subir 200% en el año.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.cnbctv18.com/market/micron-q1-fiscal-2027-results-beat-guidance-demand-outlook-disappoints-share-price-falls-20056747.htm" target="_blank" rel="noopener">CNBC TV18</a></div>
+        <article class="card" data-search="physical intelligence ronda valuacion avenir lux capital deepmind stanford berkeley pi1 robotica">
+          <span class="tag money">Physical Intelligence · Ronda</span>
+          <h3>Physical Intelligence levanta US$1,500 millones a valuación de US$20,600 millones</h3>
+          <div class="metric">US$20,600 millones <small>de valuación · ~US$3,500 millones levantados en total</small></div>
+          <p>La ronda fue liderada por Avenir y Lux Capital y lleva el total acumulado a unos US$3,500 millones. La empresa, fundada en 2024 por investigadores de DeepMind, Stanford y UC Berkeley, presentó su modelo pi1 con tareas continuas de casi siete minutos sin intervención.</p>
+          <div class="source">Fuente: <a href="https://mergermonday.com/2026/12/physical-intelligence-raises-1-5-billion-at-20-6-billion/" target="_blank" rel="noopener">Merger Monday</a></div>
         </article>
-        <article class="card wide" data-search="wall street nvidia nasdaq sp500 semiconductores sox rally">
-          <span class="tag money">Wall Street · Cierre 17 dic</span>
-          <h3>Wall Street repunta con fuerza: Nvidia sube 11.9% en la jornada</h3>
-          <div class="metric">+11.9% <small>Nvidia en el día · Nasdaq +4.14% · S&amp;P 500 +3.19%</small></div>
-          <p>El índice de semiconductores SOX avanzó 8.7% y Nvidia sumó 15.7% en dos sesiones, en un repunte impulsado por el optimismo en IA.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.tradingview.com/news/binance_news:dc0d96bc6094b:0-wall-street-surges-as-ai-optimism-fuels-tech-rally-nasdaq-jumps-4-14/" target="_blank" rel="noopener">TradingView News</a></div>
+        <article class="card" data-search="databricks ramp rondas valuacion ingreso anual tpg clearlake jp morgan t rowe price crunchbase">
+          <span class="tag money">Databricks · Ramp · Rondas</span>
+          <h3>Databricks capta US$4,000 millones a US$236,000 millones de valuación; Ramp, US$3,000 millones a US$78,000 millones</h3>
+          <figure class="note-img">
+            <img src="assets/img-databricks-ramp.jpg" alt="Ilustración de Crunchbase News sobre las rondas de financiamiento más grandes de la semana" loading="lazy">
+            <figcaption>Ilustración: Dom Guzman / Crunchbase News</figcaption>
+          </figure>
+          <p>La semana del 12 al 18 de diciembre tuvo cuatro rondas de US$1,000 millones o más en EE. UU. Databricks superó US$8,000 millones de ingreso anual (+70% interanual), en una ronda liderada por TPG, Clearlake, J.P. Morgan Asset Management y T. Rowe Price; Ramp suma unos US$8,000 millones levantados.</p>
+          <div class="source">Fuente: <a href="https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/" target="_blank" rel="noopener">Crunchbase News</a></div>
         </article>
       </div>
     </section>
 
     <section id="ciber">
-      <div class="sec-head"><span class="sec-num">05</span><div><h2>Ciberseguridad con IA</h2><p>Agentes ofensivos explotan NemesIIS hasta el Departamento de Justicia de EE. UU.; Google restringe su modelo cibernético a defensores verificados y Palo Alto compra Clutch para gobernar identidades de agentes.</p></div></div>
+      <div class="sec-head"><span class="sec-num">05</span><div><h2>Ciberseguridad con IA</h2><p>Vulnerabilidades explotadas aparecen en campañas con agentes de IA y ServiceNow corrige una falla crítica de su AI Platform.</p></div></div>
       <div class="cards">
-        <article class="card" data-search="nemesiis artex agentes ataque departamento justicia eeuu cve asp.net iis">
-          <span class="tag risk">NemesIIS · Artex · DOJ</span>
-          <h3>Ataques con agentes de IA explotan NemesIIS y alcanzan al Departamento de Justicia de EE. UU.</h3>
-          <p>El marco ofensivo Artex explotó un sistema heredado de notificaciones ya retirado, vía CVE-2026-142748 en ASP.NET clásico/IIS. Los registros sugieren copia de archivos el 10 dic, posiblemente teléfonos y mensajes; el Departamento no confirma los datos ni el uso de IA.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290" target="_blank" rel="noopener">The Register</a></div>
+        <article class="card wide" data-search="cisa vulnerabilidades explotadas agentes ia f5 big-ip veeam grafana next.js apache tomcat nginx barracuda parcheo">
+          <span class="tag risk">CISA · Vulnerabilidades explotadas</span>
+          <h3>15 de 22 vulnerabilidades explotadas que CISA agregó aparecen en campañas con agentes de IA</h3>
+          <figure class="note-img">
+            <img src="assets/img-cisa-bti.png" alt="Infografía de BTI Group sobre resiliencia física, cibernética y operativa" loading="lazy">
+            <figcaption>Imagen: BTI Group</figcaption>
+          </figure>
+          <div class="metric">15 de 22 <small>vulnerabilidades agregadas por CISA el 16 de diciembre</small></div>
+          <p>El reporte del 18 de diciembre revisa la lista que CISA agregó el 16: los productos afectados incluyen F5 BIG-IP, Veeam, Grafana, Next.js y Apache Tomcat, algunos parcheados hace años. En pruebas de OpenAI, su modelo logró ejecución de código en cada intento contra una falla conocida de NGINX, mientras un exploit fijo falló siempre. Barracuda advirtió que parchear no limpia una intrusión previa.</p>
+          <div class="source">Fuente: <a href="https://www.btigroup.com/post/ai-cybersecurity-update-december-18-2026/" target="_blank" rel="noopener">BTI Group</a></div>
         </article>
-        <article class="card" data-search="google gemini titanium modelo cibernetico defensores fairwind beacon zero-days codemender">
-          <span class="tag risk">Google · Gemini Titanium</span>
-          <h3>Google presenta Gemini Titanium, modelo cibernético restringido a defensores verificados</h3>
-          <div class="metric">US$6 / US$30 <small>por millón de tokens de entrada / salida</small></div>
-          <p>Anuncio del 16 dic con cobertura el 17: solo socios aprobados vía Fairwind Beacon. Google afirma más de 100 zero-days reportados por 5 investigadores en 48 horas y 140 fallas en Chrome vía CodeMender; son cifras de Google.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.thedailystar.net/news/technology/news/google-launches-titanium-its-first-dedicated-cyber-model-only-vetted-defenders-4363376" target="_blank" rel="noopener">The Daily Star</a></div>
-        </article>
-        <article class="card" data-search="palo alto networks clutch security identidades agentes prisma airs idira shadow ai">
-          <span class="tag risk">Palo Alto Networks · Clutch Security</span>
-          <h3>Palo Alto Networks comprará Clutch Security para gobernar identidades de agentes de IA</h3>
-          <p>Clutch gobierna identidades no humanas: su Identity Lineage Graph conecta agentes, claves, tokens, responsables y recursos. Se integrará en Prisma AIRS e Idira contra el shadow AI; el cierre se espera en el 3T fiscal 2027 y los términos no se revelaron.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html" target="_blank" rel="noopener">PR Newswire</a></div>
-        </article>
-        <article class="card" data-search="mercor ciberataque anthropic google pausan proyectos forbes">
-          <span class="tag risk">Mercor · Ciberataque</span>
-          <h3>Mercor confirma su segundo ciberataque del año y clientes pausan proyectos</h3>
-          <p>El incidente ocurrió a finales de noviembre; Anthropic y Google pausaron trabajo según Forbes. Mercor dice que contuvo el ataque en 24 horas y que la infraestructura afectada fue limitada, sin revelar el impacto completo.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.reuters.com/legal/litigation/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-2026-12-17/" target="_blank" rel="noopener">Reuters</a></div>
+        <article class="card wide" data-search="servicenow ai platform falla critica cve sandbox ejecucion codigo sin sesion">
+          <span class="tag risk">ServiceNow · AI Platform · CVE</span>
+          <h3>ServiceNow corrige falla crítica de su AI Platform (9.3/10) explotable sin iniciar sesión</h3>
+          <div class="metric">9.3/10 <small>CVE-2026-138442 · sin cuenta</small></div>
+          <p>La falla CVE-2026-138442 permite saltar el sandbox y ejecutar código sin cuenta. Hay versiones en conflicto: el registro CVE dice que hubo explotación limitada antes de la corrección y la empresa dice no hallar evidencia de explotación maliciosa. ServiceNow también corrigió CVE-2026-133518 (6.9) y CVE-2026-129922 (8.7).</p>
+          <div class="source">Fuente: <a href="https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/amp/" target="_blank" rel="noopener">Cyber Security News</a></div>
         </article>
       </div>
     </section>
 
     <section id="aws">
-      <div class="sec-head aws-head"><span class="sec-num" style="background:var(--aws)">06</span><div><h2>AWS — Capítulo clave</h2><p>Quick Sight ya permite crear y editar dashboards conversando con la IA, con controles antes de publicar cifras.</p></div></div>
+      <div class="sec-head aws-head"><span class="sec-num" style="background:var(--aws)">06</span><div><h2>AWS — Capítulo clave</h2><p>AWS AgentCore ya pone precio a cada agente: costo por sesión, paso y alarma en dólares.</p></div></div>
       <div class="cards">
-        <article class="card wide" data-search="aws quick sight dashboards conversacion quick chat visuales filtros parametros campos calculados author pro sao paulo">
-          <span class="tag aws">AWS Quick Sight · Dashboards conversacionales</span>
-          <h3>AWS Quick Sight ya permite crear y editar dashboards conversando con la IA</h3>
-          <figure class="note-img">
-            <img src="assets/img-aws-quick-dashboards.png" alt="Imagen de AWS sobre crear y refinar dashboards conversando en AWS Quick" loading="lazy">
-            <figcaption>Crédito: Amazon Web Services.</figcaption>
-          </figure>
-          <p>Los autores modifican visuales, filtros, parámetros y campos calculados y agregan hojas desde Quick Chat o un panel junto al editor. Quick pregunta ante ambigüedad, muestra la expresión generada y advierte si un cambio oculta información. Requiere Quick Enterprise con al menos un Author Pro; disponible en 10 regiones incluida São Paulo, sin región de México en la lista.</p>
-          <div class="why"><b>Relevante para Finvivir:</b> tableros de cartera y cobranza editables en lenguaje natural, con revisión de la expresión antes de publicar cifras.</div>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/" target="_blank" rel="noopener">AWS Machine Learning Blog</a></div>
+        <article class="card wide" data-search="aws bedrock agentcore costos agente sesion cloudwatch estimatedcostbyagent inferencia alarmas re:invent quick">
+          <span class="tag aws">AWS Bedrock AgentCore · Costos por agente</span>
+          <h3>AWS AgentCore ya pone precio a cada agente: costo por sesión, paso y alarma en dólares</h3>
+          <div class="metric">61.8% / 94.6% <small>peso de la inferencia en sesiones de uno y cuatro turnos, en el ejemplo de AWS</small></div>
+          <p>La visibilidad de costos de Amazon Bedrock AgentCore, presentada en re:Invent 2026 y detallada por AWS el 18 de diciembre, atribuye un costo estimado a inferencia, cómputo, gateway, memoria, navegador, intérprete de código y evaluaciones. En el ejemplo, la inferencia fue 61.8% del costo en una sesión de un turno y 94.6% en una de cuatro; las métricas EstimatedCostByAgent en CloudWatch permiten alarmas en dólares, sin relleno retroactivo, y son estimaciones con precios públicos, no para conciliar la factura.</p>
+          <div class="why"><b>Nota honesta:</b> hoy no hubo novedad nueva de AWS Quick distinta a la de ayer, por eso el capítulo va con AgentCore.</div>
+          <div class="source">Fuente: <a href="https://www.aib.vote/en/news/aws-agentcore-agent-cost-visibility" target="_blank" rel="noopener">AIB</a></div>
         </article>
       </div>
     </section>
 
     <section id="finvivir">
-      <div class="sec-head finv-head"><span class="sec-num" style="background:var(--green)">07</span><div><h2>Finvivir: México, Colombia, Perú, Filipinas y Brasil</h2><p>Banxico cierra 2026 sin recorte, Colombia decide hoy su tasa y en Chiapas denuncian extorsión a más de 400 productores de tilapia.</p></div></div>
-      <p id="countryNote" style="color:var(--muted);font-size:14px;margin:0 0 6px">Mostrando las notas de hoy: México y Colombia. Toca un país para filtrar.</p>
+      <div class="sec-head finv-head"><span class="sec-num" style="background:var(--green)">07</span><div><h2>Finvivir: México, Colombia, Perú, Filipinas y Brasil</h2><p>Colombia sube su tasa a 12.5%, Perú transfiere S/176 millones para garantías MYPE ante El Niño y 65% de peruanos sigue sin financiamiento formal.</p></div></div>
+      <p id="countryNote" style="color:var(--muted);font-size:14px;margin:0 0 6px">Mostrando las notas de hoy: Colombia y Perú. Toca un país para filtrar.</p>
       <div class="cards" id="finvCards">
-        <article class="card wide" data-country="mx" data-search="mexico banxico tasa interes inflacion heath fondeo morosidad rural">
-          <span class="tag money">🇲🇽 México · Banxico · Tasa de interés</span>
-          <h3>Banxico mantiene la tasa en 6.25% y cierra 2026 sin nuevo recorte</h3>
-          <div class="metric">6.25% <small>votación 4-1 · Heath votó subir a 6.50% en su última decisión</small></div>
-          <p>Banxico subió su previsión de inflación del 4T 2026 de 3.7% a 4.0% y la del 1T 2027 de 3.4% a 3.8%; la meta de 3% se alcanzaría en el 4T 2027.</p>
-          <div class="why"><b>Para Finvivir:</b> sin alivio de fondeo; planear 2027 con tasas restrictivas y vigilar la morosidad rural.</div>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.eleconomista.com.mx/sectorfinanciero/banxico-mantiene-tasa-interes-cierra-6-25-20261217-849560.html" target="_blank" rel="noopener">El Economista</a></div>
-        </article>
-        <article class="card" data-country="co" data-search="colombia banco republica tasa interes inflacion anif bancolombia">
+        <article class="card wide" data-country="co" data-search="colombia banco republica tasa interes inflacion junta directiva salario minimo fondeo mora">
           <span class="tag money">🇨🇴 Colombia · Banco de la República · Tasa</span>
-          <h3>Colombia decide hoy si mantiene su tasa en 12.25%</h3>
-          <div class="metric">12.25% <small>inflación 6.62% anual en noviembre, máxima desde jul 2024</small></div>
-          <p>La decisión aún no se anunciaba al investigar: en la encuesta ANIF, 11 de 16 esperan pausa, 4 un alza a 12.50% y 1 a 12.75%; Bancolombia anticipa +25 puntos base.</p>
-          <div class="why"><b>Para Finvivir:</b> postura muy contractiva, con riesgo en el ingreso real de los clientes.</div>
-          <div class="source">18 dic 2026 · Fuente: <a href="https://www.semana.com/economia/macroeconomia/articulo/hoy-ultima-reunion-del-ano-de-la-junta-directiva-del-banco-de-la-republica-como-cerraran-2026-las-tasas-de-interes/202636/" target="_blank" rel="noopener">Semana</a></div>
+          <h3>Actualización: Colombia sube la tasa a 12.5% y cierra 2026 en modo restrictivo</h3>
+          <div class="metric">12.5% <small>+25 pb desde 12.25% · votación 4-2-1</small></div>
+          <p>Ayer la decisión estaba pendiente; el 18 de diciembre la Junta subió la tasa 25 puntos base, de 12.25% a 12.5%, con votación 4-2-1. La inflación anual de noviembre fue 6.6% (6.3% en octubre), con alimentos en 8.3% y expectativas para 2027 en 5.3%, frente a una meta de 3%; el salario mínimo quedó por encima de la inflación esperada y la productividad.</p>
+          <div class="why"><b>Lectura Finvivir:</b> fondeo y mora bajo presión en Colombia entrando a 2027.</div>
+          <div class="source">Fuente: <a href="https://www.banrep.gov.co/es/noticias/junta-directiva/junta-directiva-diciembre-2026" target="_blank" rel="noopener">Banco de la República</a></div>
         </article>
-        <article class="card" data-country="mx" data-search="mexico chiapas malpaso extorsion tilapia productores apic pac cobranza rural">
-          <span class="tag money">🇲🇽 México · Malpaso, Chiapas · Extorsión</span>
-          <h3>Denuncian extorsión a más de 400 productores de tilapia en Malpaso, Chiapas</h3>
-          <p>Según la denuncia del 17 dic, un grupo armado convocó el 14 dic a más de 400 productores de Apic Pac para imponer un precio de 65 pesos/kg frente a 55, a cambio de 1 peso por kilo para el grupo. El gobernador ordenó investigar, la Fiscalía abrió carpeta y hay operativo. Es una denuncia en investigación, no un hecho probado.</p>
-          <div class="why"><b>Para Finvivir:</b> riesgo para márgenes, crédito y cobranza rural en Chiapas.</div>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://www.infobae.com/mexico/2026/12/18/gobernador-de-chiapas-promete-ser-implacable-tras-denuncia-de-extorsion-de-el-comandante-en-malpaso/?outputType=amp-type" target="_blank" rel="noopener">Infobae México</a></div>
+        <article class="card" data-country="pe" data-search="peru mype el nino fondo crecer fedetur garantias creditos reprogramaciones decreto urgencia mef">
+          <span class="tag money">🇵🇪 Perú · MYPE · El Niño</span>
+          <h3>Perú transfiere S/176 millones para garantizar créditos MYPE ante El Niño</h3>
+          <div class="metric">S/176 millones <small>S/136 millones al Fondo CRECER y S/40 millones a FEDETUR</small></div>
+          <p>El Decreto de Urgencia 024-2026, vigente hasta el 30 de enero de 2027, transfiere S/136 millones al Fondo CRECER para garantías de créditos nuevos y reprogramaciones, y S/40 millones a FEDETUR para MYPE turísticas. CRECER ya adjudicó S/520.7 millones en garantías el 4 de diciembre, con demanda de S/855.2 millones entre once entidades.</p>
+          <div class="why"><b>Lectura:</b> ventana de garantías y reprogramación para cartera expuesta al clima.</div>
+          <div class="source">Fuente: <a href="https://www.gob.pe/institucion/mef/noticias/1490232-gobierno-aprueba-transferencia-de-recursos-para-el-fondo-crecer-y-a-fedetur-ante-el-fenomeno-el-nino" target="_blank" rel="noopener">Ministerio de Economía y Finanzas del Perú</a></div>
         </article>
-      </div>
-    </section>
-
-    <section id="herramienta">
-      <div class="sec-head"><span class="sec-num">08</span><div><h2>Herramienta de la semana</h2><p>Cada viernes, una herramienta para probar con criterio.</p></div></div>
-      <div class="cards">
-        <article class="card wide" data-search="lovable apps nativas ios android prompt expo react native prototipo">
-          <span class="tag">Lovable · Apps nativas</span>
-          <h3>Lovable ahora crea apps nativas de iOS y Android desde un prompt</h3>
-          <figure class="note-img">
-            <img src="assets/img-lovable-apps.jpg" alt="Imagen de Lovable sobre crear apps nativas de iOS y Android desde un prompt, vía TechCrunch" loading="lazy">
-            <figcaption>Crédito: Lovable, vía TechCrunch.</figcaption>
-          </figure>
-          <p>Disponible en todos los planes, con Expo/React Native, backend, cuentas, pruebas y envío a tiendas; hasta fin de año la primera app móvil es gratis hasta 20 créditos, una vez por cuenta.</p>
-          <div class="why"><b>Veredicto:</b> sí probarla para prototipar una herramienta interna o app de campo; no aún para una app financiera productiva sin revisión técnica y de seguridad.</div>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" target="_blank" rel="noopener">TechCrunch</a></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="grafica">
-      <div class="sec-head"><span class="sec-num">09</span><div><h2>Gráfica de la semana</h2><p>La escala de OpenAI en tres cifras.</p></div></div>
-      <div class="cards">
-        <article class="card wide" data-search="openai usuarios semanales gratis paises idiomas salud impact report grafica">
-          <span class="tag">OpenAI · Public Benefit Impact Report 2026</span>
-          <h3>OpenAI supera 1,200 millones de usuarios semanales; más de 90% usa gratis</h3>
-          <div class="chart" role="img" aria-label="Gráfica: 1,200 millones de usuarios semanales, más de 90% usa gratis y presencia en 180 países">
-            <div class="chart-stats">
-              <div class="chart-stat"><b>1,200 M</b><span>usuarios semanales<br>(oct 2026)</span></div>
-              <div class="chart-stat"><b>90%+</b><span>usa la versión gratis<br>(sep 2026)</span></div>
-              <div class="chart-stat"><b>180</b><span>países y territorios<br>casi 150 idiomas</span></div>
-            </div>
-            <div class="chart-bar" aria-hidden="true"><div class="chart-bar-free" style="width:90%"></div><div class="chart-bar-paid" style="width:10%"></div></div>
-            <div class="chart-legend"><span><i class="sw sw-free"></i>Gratis: más de 90%</span><span><i class="sw sw-paid"></i>De pago: menos de 10%</span></div>
-            <p class="chart-credit">Fuente: OpenAI, Public Benefit Impact Report 2026. Cifras autorreportadas por OpenAI, no auditadas.</p>
-          </div>
-          <p>El reporte del 17 dic suma más de 1,200 millones de usuarios semanales a octubre de 2026, en 180 países/territorios y casi 150 idiomas, con más de 90% en la versión gratis a septiembre de 2026 y más de 300 millones de personas preguntando sobre salud cada semana.</p>
-          <div class="source">17 dic 2026 · Fuente: <a href="https://openai.com/index/pbc-impact-report-2026/" target="_blank" rel="noopener">OpenAI</a></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="gartner">
-      <div class="sec-head"><span class="sec-num">10</span><div><h2>Gartner</h2><p>Señales de analistas para decidir compras de plataformas y agentes.</p></div></div>
-      <div class="cards">
-        <article class="card wide" data-search="gartner magic quadrant low-code agentes autonomos salesforce gobernanza verificacion seguridad">
-          <span class="tag">Gartner · Magic Quadrant low-code</span>
-          <h3>Gartner: agentes autónomos en 40% de empresas en 2028, según el Magic Quadrant low-code</h3>
-          <div class="metric">40% <small>de empresas con agentes autónomos en 2028, vs menos de 5% en 2025</small></div>
-          <p>Anuncio de Salesforce del 16 dic sobre el reporte de Gartner del 28 sep 2026: Salesforce es Leader en el 2026 Magic Quadrant for AI-Augmented Low-Code. Gartner prevé que 40% de las empresas usará agentes autónomos en la entrega productiva de apps en 2028, frente a menos de 5% en 2025, con la diferenciación en verificación, gobernanza y seguridad.</p>
-          <div class="why"><b>Para Finvivir:</b> el criterio de compra es gobierno de datos, permisos y auditoría, no solo velocidad.</div>
-          <div class="source">16 dic 2026 · Fuente: <a href="https://www.salesforce.com/blog/leader-2026-gartner-magic-quadrant-ai-augmented-low-code-application-platforms/" target="_blank" rel="noopener">Salesforce</a></div>
+        <article class="card" data-country="pe" data-search="peru microfinanzas financiamiento formal cofide mype inseguridad educacion financiera arequipa castilla">
+          <span class="tag money">🇵🇪 Perú · Microfinanzas · Inclusión</span>
+          <h3>65% de peruanos sin financiamiento formal: microfinanzas como puente, con inseguridad como riesgo</h3>
+          <div class="metric">65% <small>sin financiamiento formal</small></div>
+          <p>Luis Miguel Castilla lo planteó en el Seminario Internacional de Microfinanzas Arequipa 2026: la deuda subordinada de Cofide ampliaría el financiamiento a las MYPE. Los retos son la educación financiera y la inseguridad, que merma la capacidad de pago y expone a ciberataques; más competencia entre bancos, cajas y fintech beneficiaría a las MYPE.</p>
+          <div class="source">Fuente: <a href="https://andina.pe/agencia/noticia-las-microfinanzas-seran-clave-para-cerrar-las-brechas-credito-el-peru-1072368.aspx" target="_blank" rel="noopener">Agencia Andina</a></div>
         </article>
       </div>
     </section>
@@ -611,27 +516,24 @@ thead th{font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.08em
         <li><a href="#lanzamientos">03 · Lanzamientos</a></li>
         <li><a href="#finanzas">04 · Finanzas</a></li>
         <li><a href="#ciber">05 · Ciberseguridad con IA</a></li>
-        <li><a href="#aws">06 · AWS · Quick</a></li>
+        <li><a href="#aws">06 · AWS · Capítulo clave</a></li>
         <li><a href="#finvivir">07 · Finvivir · MX CO PE PH BR</a></li>
-        <li><a href="#herramienta">08 · Herramienta de la semana</a></li>
-        <li><a href="#grafica">09 · Gráfica de la semana</a></li>
-        <li><a href="#gartner">10 · Gartner</a></li>
       </ul>
     </div>
     <div class="sidebox">
       <h3>Si solo tienes 2 minutos</h3>
       <ul>
-        <li><b>Banxico:</b> tasa en 6.25% y previsión de inflación al alza; sin alivio de fondeo.</li>
-        <li><b>AWS Quick:</b> dashboards que se crean y editan conversando con la IA.</li>
-        <li><b>OpenAI:</b> 1,200 M de usuarios semanales y posible IPO en primavera de 2027.</li>
-        <li><b>Ciberseguridad:</b> agentes ofensivos explotaron NemesIIS; defensa para agentes en Google y Palo Alto.</li>
-        <li><b>Viernes:</b> Lovable crea apps nativas desde un prompt; Gartner ve agentes en 40% de empresas en 2028.</li>
+        <li><b>Anthropic:</b> cerró arriba de US$2 billones por primera vez y su próximo Opus bloqueará el preentrenamiento de LLM.</li>
+        <li><b>Modelos:</b> Gemini Helium, GPT-Live-1.2 con video en vivo y Muse Glimmer 1.5 abierto para una sola GPU.</li>
+        <li><b>OpenAI:</b> sus investigadores no supieron qué hizo Codex el 43% de las veces.</li>
+        <li><b>Colombia y Perú:</b> tasa colombiana a 12.5% y S/176 millones en Perú para garantías MYPE ante El Niño.</li>
+        <li><b>Ciberseguridad:</b> 15 de 22 vulnerabilidades de CISA aparecen en campañas con agentes de IA.</li>
       </ul>
     </div>
     <div class="sidebox">
       <h3>Cómo llega este brief</h3>
       <p style="margin:0;font-size:14px">Cada mañana a las <b>7:00 AM</b> por WhatsApp, en esta página con diseño. Cada noticia lleva su fuente <b>justo debajo</b>, no acumulada al final.</p>
-      <p style="margin:10px 0 0;font-size:14px">Próxima edición: <b>lunes 21 de diciembre, 7:00</b>.</p>
+      <p style="margin:10px 0 0;font-size:14px">Esta es una <b>edición especial de sábado</b>, de prueba de publicación automática; la regla sigue siendo de <b>lunes a viernes</b>. Próxima edición: <b>lunes 21 de diciembre, 7:00</b>.</p>
     </div>
   </aside>
   </div>
@@ -645,7 +547,7 @@ thead th{font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.08em
   </section>
 
   <footer>
-    <div><strong style="color:var(--ink)">Brief Diario de IA</strong><br>Edición del viernes 18 de diciembre de 2026. Preparado para Andres, con el contexto de Finvivir en México, Colombia, Perú, Filipinas y Brasil.</div>
+    <div><strong style="color:var(--ink)">Brief Diario de IA</strong><br>Edición especial de sábado 19 de diciembre de 2026, de prueba de publicación automática; la regla sigue siendo de lunes a viernes. Preparado para Andres, con el contexto de Finvivir en México, Colombia, Perú, Filipinas y Brasil.</div>
     <div>Las cifras y hechos provienen de las fuentes enlazadas debajo de cada noticia. Verifica la fuente original antes de tomar una decisión de inversión, seguridad o negocio.</div>
   </footer>
 </div>
@@ -666,7 +568,7 @@ thead th{font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.08em
   document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('[data-go]').forEach(function(x){x.classList.remove('active')});b.classList.add('active');var el=document.getElementById(b.getAttribute('data-go'));if(el)el.scrollIntoView({behavior:'smooth',block:'start'});if(isMobile() && sidebarPanel && filterToggle){sidebarPanel.classList.remove('open');filterToggle.setAttribute('aria-expanded','false');}});});
   var search=document.getElementById('search');
   search.addEventListener('input',function(){var q=search.value.trim().toLowerCase();document.querySelectorAll('.card').forEach(function(c){var t=(c.textContent+' '+(c.getAttribute('data-search')||'')).toLowerCase();c.classList.toggle('hidden',q && t.indexOf(q)===-1);});});
-  document.querySelectorAll('.country').forEach(function(btn){btn.addEventListener('click',function(){document.querySelectorAll('.country').forEach(function(x){x.classList.remove('active')});btn.classList.add('active');var code=btn.getAttribute('data-country');var note=document.getElementById('countryNote');var names={all:'Mostrando las notas de hoy: México y Colombia. Toca un país para filtrar.',mx:'México: Banxico mantiene la tasa en 6.25% y denuncian extorsión a productores de tilapia en Malpaso, Chiapas.',co:'Colombia: hoy decide si mantiene su tasa en 12.25%.',pe:'Perú: sin nota hoy en esta edición.',ph:'Filipinas: sin nota hoy en esta edición.',br:'Brasil: sin nota hoy en esta edición.'};note.textContent=names[code]||names.all;document.querySelectorAll('#finvCards .card').forEach(function(c){var list=(c.getAttribute('data-country')||'').split(' ');c.classList.toggle('hidden',code!=='all' && list.indexOf(code)===-1);});});});
+  document.querySelectorAll('.country').forEach(function(btn){btn.addEventListener('click',function(){document.querySelectorAll('.country').forEach(function(x){x.classList.remove('active')});btn.classList.add('active');var code=btn.getAttribute('data-country');var note=document.getElementById('countryNote');var names={all:'Mostrando las notas de hoy: Colombia y Perú. Toca un país para filtrar.',mx:'México: sin nota hoy en esta edición.',co:'Colombia: el Banco de la República subió la tasa a 12.5%.',pe:'Perú: S/176 millones para garantías MYPE ante El Niño y 65% sin financiamiento formal.',ph:'Filipinas: sin nota hoy en esta edición.',br:'Brasil: sin nota hoy en esta edición.'};note.textContent=names[code]||names.all;document.querySelectorAll('#finvCards .card').forEach(function(c){var list=(c.getAttribute('data-country')||'').split(' ');c.classList.toggle('hidden',code!=='all' && list.indexOf(code)===-1);});});});
   var audioEl=document.getElementById('briefAudio');
   var audioSrc=audioEl?audioEl.getAttribute('data-audio-src'):null;
   var audioSrcSet=false;
@@ -720,7 +622,7 @@ thead th{font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.08em
   }
   var toast=document.getElementById('toast');
   document.getElementById('copyBtn').addEventListener('click',function(){
-    var txt='Brief Diario de IA — 18 dic 2026\n1) Banxico mantuvo la tasa en 6.25% y subió su previsión de inflación: sin alivio de fondeo para Finvivir.\n2) AWS Quick ya crea y edita dashboards conversando con la IA, con controles antes de publicar cifras.\n3) OpenAI: 1,200 millones de usuarios semanales y posible IPO en primavera de 2027.\n4) Ciberseguridad: agentes ofensivos explotaron NemesIIS; Google y Palo Alto responden con defensa para agentes.\n5) Viernes: Lovable crea apps nativas desde un prompt; Gartner ve agentes en 40% de empresas en 2028.';
+    var txt='Brief Diario de IA — 19 dic 2026 (edición especial de sábado)\n1) Anthropic cerró el viernes arriba de US$2 billones por primera vez: +12.78% a US$155.07, US$2.07 billones, antes de entrar al Nasdaq-100 el 21 de diciembre.\n2) Viernes de modelos: Gemini Helium (US$1.50/US$7.50 por millón de tokens), GPT-Live-1.2 con video en vivo y Muse Glimmer 1.5 abierto de 30 mil millones de parámetros para una sola GPU.\n3) Anthropic bloqueará en su próximo Opus la investigación de preentrenamiento de LLM y retrasó su siguiente entrenamiento mayor al menos seis semanas; no bloquea modelos financieros ni antifraude.\n4) Colombia subió la tasa 25 pb a 12.5%; Perú transfirió S/176 millones para garantías de créditos MYPE ante El Niño.\n5) Ciberseguridad: 15 de 22 vulnerabilidades agregadas por CISA el 16 de diciembre aparecen en campañas con agentes de IA.';
     function done(){toast.classList.add('show');setTimeout(function(){toast.classList.remove('show')},2200);}
     if(navigator.clipboard && navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(done);}else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);done();}
   });
