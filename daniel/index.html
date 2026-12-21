@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>Brief Diario de Inversiones para Daniel — Sábado 19 de diciembre de 2026</title>
+<title>Brief Diario de Inversiones para Daniel — Lunes 21 de diciembre de 2026</title>
 <style>
 :root{
   --bg:#FFFFFF; --paper:#FFFFFF; --ink:#363737; --muted:#868787; --line:#E6E6E6;
@@ -205,19 +205,19 @@ table.quick td.num{white-space:nowrap}
 <body>
 <header class="masthead">
   <div class="masthead-in">
-    <p class="kicker">Brief diario de inversiones · Sábado · Edición especial</p>
+    <p class="kicker">Brief diario de inversiones · Lunes · Versión diaria corta</p>
     <h1>Mercados, acciones, cripto y SOFIPOs</h1>
-    <p class="date">Sábado 19 de diciembre de 2026 · Cierres del viernes 18 de diciembre, salvo que se indique otra fecha</p>
+    <p class="date">Lunes 21 de diciembre de 2026 · Preapertura de hoy y cierres del viernes 18 de diciembre, salvo que se indique otra fecha</p>
   </div>
 </header>
 <div class="wrap">
   <p class="greeting">Buenos días Daniel, que tengas un excelente día</p>
-  <blockquote class="quote">«El mercado de valores es un mecanismo para transferir dinero del impaciente al paciente.»<cite>— Warren Buffett · Frase del día</cite></blockquote>
+  <blockquote class="quote">«A corto plazo, el mercado es una máquina de votar; a largo plazo, es una máquina de pesar.»<cite>— Benjamin Graham · Frase del día</cite></blockquote>
 
   <div class="audiobox" id="audioBox">
     <h2>🎧 Escuchar el brief</h2>
     <p>Versión narrada del resumen de hoy, para escucharla sin leer todo el brief.</p>
-    <audio id="briefAudio" data-audio-src="assets/brief-2026-12-19-voz.mp3" controls></audio>
+    <audio id="briefAudio" data-audio-src="assets/brief-2026-12-21-voz.mp3" controls></audio>
   </div>
 
   <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-expanded="false" aria-controls="sidebarPanel">Secciones del brief</button>
@@ -229,132 +229,145 @@ table.quick td.num{white-space:nowrap}
       <button id="clearFilter" type="button">Ver todo</button>
     </div>
     <div class="links" id="tocLinks">
-      <a href="#resumen">Resumen</a><a href="#cifras">Cifras del día</a><a href="#tabla">Tabla rápida</a><a href="#nvda">NVDA</a><a href="#amzn">AMZN</a><a href="#googl">GOOGL</a><a href="#meta">META</a><a href="#msft">MSFT</a><a href="#now">NOW</a><a href="#sofi">SOFI</a><a href="#nflx">NFLX</a><a href="#cripto">Cripto</a><a href="#mexico">México / SOFIPOs</a><a href="#deepdive">Deep dive mañana</a>
+      <a href="#resumen">Resumen</a><a href="#cifras">Cifras del día</a><a href="#tabla">Tabla rápida</a><a href="#nvda">NVDA</a><a href="#amzn">AMZN</a><a href="#googl">GOOGL</a><a href="#meta">META</a><a href="#msft">MSFT</a><a href="#now">NOW</a><a href="#sofi">SOFI</a><a href="#nflx">NFLX</a><a href="#cripto">Cripto</a><a href="#mexico">México / SOFIPOs</a><a href="#vigilar">Qué vigilar</a><a href="#deepdive">Deep dive mañana</a>
     </div>
   </nav>
   </aside>
   <div class="main-col">
   <div id="noResults">Ninguna sección coincide con tu búsqueda. Prueba con un ticker como NVDA, AMZN, GOOGL, META, MSFT, NOW, SOFI o NFLX.</div>
 
-  <section id="resumen" data-search="resumen 60 segundos rally nasdaq micron anthropic bitcoin ethereum cripto">
+  <section id="resumen" data-search="resumen 60 segundos futuros navidad nvidia senado anthropic nasdaq bitcoin ethereum peso">
     <h2 class="sec">Resumen en 60 segundos</h2>
     <div class="summary">
       <div class="news">
-        <div class="news-item"><p>Tercer día de rally: Nasdaq +1.92% a 24,888.18, S&amp;P 500 +1.46% a 7,301.33, Dow +1.23% a 49,574.63 el viernes 18; en la semana Nasdaq ~+5.5%, S&amp;P ~+3%, Dow ~+1%.</p><p class="src">Fuente: <a href="https://www.elfinanciero.com.mx/mercados/2026/12/18/wall-street-abre-con-ganancias-encabezadas-por-el-dow-jones-como-opera-hoy/" target="_blank" rel="noopener noreferrer">El Financiero — Wall Street abre con ganancias encabezadas por el Dow Jones</a></p></div>
-        <div class="news-item"><p>Actualización de Micron (ayer reportó récord): el viernes cayó ~6.2% porque su guía de ingresos de US$68,000 millones para el trimestre a febrero quedó debajo de lo que esperaban algunos analistas (~US$70,000 millones).</p><p class="src">Fuente: <a href="https://www.lanacion.com.ar/estados-unidos/wall-street-cierra-al-alza-y-mantiene-tendencia-positiva-pese-a-la-caida-de-micron-nid18122026/" target="_blank" rel="noopener noreferrer">La Nación — Wall Street cierra al alza pese a la caída de Micron</a></p></div>
-        <div class="news-item"><p>Anthropic +12.78% a US$155.07, superó por primera vez US$2 billones de capitalización.</p><p class="src">Fuente: <a href="https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-y-anthropic-supera-los-2-billones-de-dolares-en-capitalizacion-l-mercados-l-wall-street-l-ultimas-noticia/" target="_blank" rel="noopener noreferrer">El Comercio — Wall Street cierra en verde y Anthropic supera los 2 billones de dólares en capitalización</a></p></div>
-        <div class="news-item"><p>Cripto rebota esta mañana de sábado: Bitcoin ~US$47,000 (+~5% en 24h) y Ethereum ~US$1,565 (+~9-10% en 24h), ahora sí acompañando el apetito de riesgo.</p><p class="src">Fuente: <a href="https://www.lanacion.com.ar/economia/IA/criptomonedas-hoy-cotizacion-de-las-principales-divisas-digitales-al-19-de-diciembre-nid19122026/" target="_blank" rel="noopener noreferrer">La Nación — Criptomonedas hoy: cotización al 19 de diciembre</a></p></div>
+        <div class="news-item"><p>Semana corta por Navidad y futuros en verde: Nasdaq 100 +0.65%, S&amp;P 500 +0.41% y Dow +0.12% en la preapertura (05:20 ET); Alphabet +3.6%, Nvidia +3.1% y Meta +1.9% lideran entre las grandes.</p><p class="src">Fuente: <a href="https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/" target="_blank" rel="noopener noreferrer">Reuters — Futuros de Wall Street suben con chips y megacaps</a></p></div>
+        <div class="news-item"><p>Actualización Nvidia: el Senado aprobó el domingo por consentimiento unánime endurecer los controles de exportación de chips avanzados de IA a China; hoy vota la Cámara con procedimiento acelerado (mayoría de dos tercios). Aun así, NVDA subía en preapertura.</p><p class="src">Fuente: <a href="https://www.reuters.com/es/economia/OSOQW43HTZMHPF4PMCIQRRTJGA-2026-12-20/" target="_blank" rel="noopener noreferrer">Reuters — El Senado aprueba ley de control de exportaciones</a></p></div>
+        <div class="news-item"><p>Anthropic entra hoy al Nasdaq-100 tras cerrar el viernes sobre US$2 billones de capitalización (ya reportado el sábado); la actualización de hoy es que caía ~1.8% en preapertura a US$152.30, con la compra forzada de fondos índice ya hecha en gran parte el viernes.</p><p class="src">Fuente: <a href="https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/" target="_blank" rel="noopener noreferrer">Reuters — Anthropic poised to fall on first day in Nasdaq 100</a></p></div>
+        <div class="news-item"><p>Cripto borra el rebote del sábado: Bitcoin ~US$45,116 (-3.04% en 24 h) y Ethereum ~US$1,495 (-3.75%) esta mañana, sin acompañar el rally bursátil. El peso arranca cerca de 20.10 por dólar.</p><p class="src">Fuentes: <a href="https://finnhub.io/?q=%22BTC%22" target="_blank" rel="noopener noreferrer">Finnhub — BTC</a> · <a href="https://lado.mx/noticia/22611453/" target="_blank" rel="noopener noreferrer">Lado.mx — Dólar hoy</a></p></div>
       </div>
     </div>
   </section>
 
-  <section id="cifras" data-search="cifras del dia cierre viernes sp500 dow nasdaq semana vencimiento opciones cuadruple">
-    <h2 class="sec">Cifras del día · Cierre viernes 18 dic 2026</h2>
+  <section id="cifras" data-search="cifras del dia preapertura futuros nasdaq sp dow bono petroleo brent wti oro peso banxico">
+    <h2 class="sec">Cifras del día · Preapertura lunes 21 dic 2026</h2>
     <div class="figures">
-      <div class="fig"><div class="t">S&amp;P 500</div><div class="v">7,301.33</div><div class="d up">+1.46%</div></div>
-      <div class="fig"><div class="t">Dow Jones</div><div class="v">49,574.63</div><div class="d up">+1.23%</div></div>
-      <div class="fig"><div class="t">Nasdaq Composite</div><div class="v">24,888.18</div><div class="d up">+1.92%</div></div>
-      <div class="fig"><div class="t">Semana</div><div class="v">Nasdaq ~+5.5%</div><div class="d up">S&amp;P ~+3% · Dow ~+1%</div></div>
+      <div class="fig"><div class="t">Futuros · 05:20 ET</div><div class="v">Nasdaq 100 +0.65%</div><div class="d up">S&amp;P 500 +0.41% · Dow +0.12%</div></div>
+      <div class="fig"><div class="t">Bono EE.UU. 10 años</div><div class="v">~4.99%</div><div class="d">Cerca del 5%</div></div>
+      <div class="fig"><div class="t">Petróleo</div><div class="v">Brent ~US$90.53</div><div class="d up">+0.6% · WTI feb. ~US$81.19</div></div>
+      <div class="fig"><div class="t">Oro</div><div class="v">~US$3,648-3,673</div><div class="d">Por onza</div></div>
+      <div class="fig"><div class="t">Peso / Banxico</div><div class="v">~20.10 por dólar</div><div class="d">Banxico 6.25%</div></div>
     </div>
-    <p class="src">Fuente: <a href="https://www.elfinanciero.com.mx/mercados/2026/12/18/wall-street-abre-con-ganancias-encabezadas-por-el-dow-jones-como-opera-hoy/" target="_blank" rel="noopener noreferrer">El Financiero — Wall Street abre con ganancias encabezadas por el Dow Jones</a></p>
+    <p class="src">Fuentes: <a href="https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/" target="_blank" rel="noopener noreferrer">Reuters — Futuros de Wall Street suben con chips y megacaps</a> · <a href="https://www.lanacion.com.ar/agencias/el-crudo-sube-tras-los-ataques-en-oriente-medio-y-la-incertidumbre-sobre-el-suministro-nid21122026/" target="_blank" rel="noopener noreferrer">La Nación — El crudo sube tras los ataques en Oriente Medio</a> · <a href="https://www.ambito.com/finanzas/wall-street-busca-extender-las-ganancias-impulsada-las-tecnologicas-y-el-petroleo-ronda-los-us90-n6358032" target="_blank" rel="noopener noreferrer">Ámbito — Wall Street busca extender las ganancias; petróleo ronda los US$90 (oro/petróleo)</a></p>
     <div class="analysis">
-      <p><span class="tag tag-analysis">Análisis</span> Tres días de rebote confirman apetito de riesgo de corto plazo, pero el viernes vencieron opciones por ~US$7.6 billones (vencimiento cuádruple), lo que infla volumen y movimientos; no leerlo como tendencia confirmada.</p>
-      <p class="src">Fuente del vencimiento: <a href="https://www.ambito.com/finanzas/las-bolsas-europa-y-asia-operan-al-alza-mientras-wall-street-anticipa-una-rueda-negativa-n6357269" target="_blank" rel="noopener noreferrer">Ámbito — Las bolsas de Europa y Asia operan al alza mientras Wall Street anticipa una rueda negativa</a></p>
+      <p><span class="tag tag-analysis">Análisis</span> El rebote entra a su cuarta sesión con el bono a 10 años rozando 5% y petróleo en ~US$90 por ataques a petroleros: es un rally de megacaps, no de todo el mercado, y la prueba real llega el miércoles con PCE y PIB. Con liquidez navideña, cualquier titular (voto de la Cámara hoy) mueve más de lo normal.</p>
     </div>
   </section>
 
-  <section id="tabla" data-search="tabla rapida watchlist precio cierre cambio objetivo nvda amzn googl meta msft now sofi nflx">
-    <h2 class="sec">Tabla rápida · Cierre 18 dic 2026</h2>
-    <p>Precio de cierre del 18 dic, cambio del día y objetivo promedio de analistas consultado el 18 dic.</p>
+  <section id="tabla" data-search="tabla rapida preapertura precio cambio objetivo analistas nvda amzn googl meta msft now sofi nflx">
+    <h2 class="sec">Tabla rápida · Preapertura 21 dic 2026</h2>
+    <p>Precio de preapertura ~07:06 ET (salvo NOW 04:43 ET), cambio vs cierre del viernes 18 y objetivo promedio de analistas. Nota: objetivos Fizland 21 dic, salvo SOFI MarketBeat 20 dic; los objetivos cambian según la fuente que los agrega.</p>
     <table class="quick">
-      <thead><tr><th>Empresa</th><th>Precio</th><th>Cambio del día</th><th>Objetivo promedio analistas</th></tr></thead>
+      <thead><tr><th>Empresa</th><th>Precio preapertura</th><th>Cambio vs cierre vie. 18</th><th>Objetivo promedio analistas</th></tr></thead>
       <tbody>
-        <tr><td class="n">NVDA · Nvidia</td><td class="num">$141.22</td><td class="num up">+2.50%</td><td class="num">$249.36</td></tr>
-        <tr><td class="n">AMZN · Amazon</td><td class="num">$264.38</td><td class="num up">+1.91%</td><td class="num">$322.96</td></tr>
-        <tr><td class="n">GOOGL · Alphabet</td><td class="num">$282.49</td><td class="num up">+0.92%</td><td class="num">$407.73</td></tr>
-        <tr><td class="n">META · Meta</td><td class="num">$712.46</td><td class="num up">+1.23%</td><td class="num">$831.14</td></tr>
-        <tr><td class="n">MSFT · Microsoft</td><td class="num">$452.15</td><td class="num up">+2.95%</td><td class="num">$609.53</td></tr>
-        <tr><td class="n">NOW · ServiceNow</td><td class="num">$79.49</td><td class="num up">+0.44%</td><td class="num">$122.27 (consenso)</td></tr>
-        <tr><td class="n">SOFI · SoFi</td><td class="num">$13.13</td><td class="num up">+4.12%</td><td style="white-space:normal">Sin objetivo verificado hoy</td></tr>
-        <tr><td class="n">NFLX · Netflix</td><td class="num">$61.53</td><td class="num up">+1.74%</td><td class="num">$63.88 (consenso)</td></tr>
+        <tr><td class="n">NVDA · Nvidia</td><td class="num">$143.89</td><td class="num up">+1.89%</td><td class="num">$225.98</td></tr>
+        <tr><td class="n">AMZN · Amazon</td><td class="num">$268.98</td><td class="num up">+1.74%</td><td class="num">$328.65</td></tr>
+        <tr><td class="n">GOOGL · Alphabet</td><td class="num">$293.50</td><td class="num up">+3.90%</td><td class="num">$387.55</td></tr>
+        <tr><td class="n">META · Meta</td><td class="num">$731.48</td><td class="num up">+2.67%</td><td class="num">$840.55</td></tr>
+        <tr><td class="n">MSFT · Microsoft</td><td class="num">$459.52</td><td class="num up">+1.63%</td><td class="num">$637.40</td></tr>
+        <tr><td class="n">NOW · ServiceNow</td><td class="num">$81.52</td><td class="num up">+2.55%</td><td class="num">$150.45</td></tr>
+        <tr><td class="n">SOFI · SoFi</td><td class="num">$13.31</td><td class="num up">+1.37%</td><td class="num">$20.97</td></tr>
+        <tr><td class="n">NFLX · Netflix</td><td class="num">$61.95</td><td class="num up">+0.68%</td><td class="num">$83.27</td></tr>
       </tbody>
     </table>
-    <p class="src">Fuentes: <a href="https://marketsondeck.net/market-tape/2026-12-18/" target="_blank" rel="noopener noreferrer">MarketsOnDeck — Market Tape, 18 dic 2026</a> · <a href="https://finnhub.io/?q=%22SOFI%22" target="_blank" rel="noopener noreferrer">Finnhub — SOFI</a> · <a href="https://finnhub.io/?q=%22NOW%22" target="_blank" rel="noopener noreferrer">Finnhub — NOW</a></p>
+    <p class="src">Fuentes: <a href="https://finnhub.io/?q=%22NVDA%22" target="_blank" rel="noopener noreferrer">Finnhub — NVDA</a> · <a href="https://finnhub.io/?q=%22GOOGL%22" target="_blank" rel="noopener noreferrer">Finnhub — GOOGL</a> · <a href="https://finnhub.io/?q=%22META%22" target="_blank" rel="noopener noreferrer">Finnhub — META</a> · <a href="https://finnhub.io/?q=%22AMZN%22" target="_blank" rel="noopener noreferrer">Finnhub — AMZN</a> · <a href="https://finnhub.io/?q=%22MSFT%22" target="_blank" rel="noopener noreferrer">Finnhub — MSFT</a> · <a href="https://finnhub.io/?q=%22SOFI%22" target="_blank" rel="noopener noreferrer">Finnhub — SOFI</a> · <a href="https://finnhub.io/?q=%22NFLX%22" target="_blank" rel="noopener noreferrer">Finnhub — NFLX</a> · <a href="https://www.insidearbitrage.com/symbol-metrics/NOW/peers/" target="_blank" rel="noopener noreferrer">InsideArbitrage — NOW</a> · <a href="https://fizland.com/digests/top-analyst-rated-stocks-and-smart-money" target="_blank" rel="noopener noreferrer">Fizland — Objetivos 21 dic</a></p>
   </section>
 
-  <section id="empresas" data-search="por empresa noticia movimiento analisis corto sabado">
+  <section id="empresas" data-search="por empresa noticia movimiento analisis preapertura">
     <h2 class="sec">Por empresa · Noticia, movimiento y análisis</h2>
-    <p>Noticia clave con fecha, movimiento del viernes 18 y análisis corto por emisora.</p>
+    <p>Precio de preapertura y cambio vs cierre del viernes 18, noticia con fecha y análisis corto por emisora.</p>
   </section>
 
   <div class="stocks-grid">
-  <article class="stock" id="nvda" data-search="nvda nvidia micron lutnick chips china comparecencia">
-    <div class="stock-head"><span class="ticker">NVDA</span><h2>Nvidia</h2><span class="price">$141.22</span><span class="chg up">+2.50% el 18 dic</span></div>
-    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 18 dic</span> Subió pese a la caída de Micron; sigue en el foco por la comparecencia de Lutnick sobre chips a China (tema de ayer, hoy solo el movimiento).</p><p class="src">Fuente: <a href="https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-y-anthropic-supera-los-2-billones-de-dolares-en-capitalizacion-l-mercados-l-wall-street-l-ultimas-noticia/" target="_blank" rel="noopener noreferrer">El Comercio — Wall Street cierra en verde y Anthropic supera los 2 billones de dólares en capitalización</a></p></div></div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Segundo día fuerte tras el +11.75% del jueves; el mercado premia que no hubo revelaciones dañinas, pero el riesgo político sigue siendo el descuento principal.</p></div>
+  <article class="stock" id="nvda" data-search="nvda nvidia senado camara controles exportacion chips china asml motley fool">
+    <div class="stock-head"><span class="ticker">NVDA</span><h2>Nvidia</h2><span class="price">$143.89</span><span class="chg up">+1.89% preapertura</span></div>
+    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 20-21 dic</span> El Senado aprobó el domingo el paquete de controles de exportación (AI Overwatch, Chip Security con rastreo de chips y MATCH para equipos ASML); la Cámara vota hoy lunes con mayoría de dos tercios. Es actualización del tema Lutnick/China de la semana pasada: ya hay texto aprobado en una cámara.</p><p class="src">Fuentes: <a href="https://www.reuters.com/es/economia/OSOQW43HTZMHPF4PMCIQRRTJGA-2026-12-20/" target="_blank" rel="noopener noreferrer">Reuters — El Senado aprueba ley de control de exportaciones</a> · <a href="https://www.infobae.com/estados-unidos/2026/12/21/la-camara-de-representantes-de-eeuu-busca-aprobar-un-paquete-de-nuevas-restricciones-a-las-exportaciones-de-chips-avanzados-de-nvidia/" target="_blank" rel="noopener noreferrer">Infobae — La Cámara busca aprobar nuevas restricciones a exportaciones de chips avanzados de Nvidia</a></p></div></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Que suba pese al titular sugiere que el mercado ya descontaba controles más duros o apuesta a que la Cámara no junte dos tercios; si pasa, el descuento político vuelve. Motley Fool (20 dic, opinión) la pone como su compra #1 de las Magníficas 7 por valuación.</p><p class="src">Fuente: <a href="https://www.fool.com/investing/2026/12/20/magnificent-seven-ranked-stocks-buy-and-which-avoid-in-2027/" target="_blank" rel="noopener noreferrer">The Motley Fool — Magníficas 7 rankeadas: cuáles comprar y cuál evitar en 2027</a></p></div>
   </article>
-  <article class="stock" id="amzn" data-search="amzn amazon bloomberg recompras capex aws flujo libre deuda">
-    <div class="stock-head"><span class="ticker">AMZN</span><h2>Amazon</h2><span class="price">$264.38</span><span class="chg up">+1.91% el 18 dic</span></div>
-    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 18 dic</span> Bloomberg reportó que las empresas de IA recortan recompras mientras sube el capex; Amazon tuvo flujo libre negativo en el 3T y capex arriba del 125% de su flujo operativo, deuda bruta ~US$295,000 millones.</p><p class="src">Fuente: <a href="https://card-benefits-tracker-188878564876.us-central1.run.app/moves/2026-12-18-ai-companies-shrink-buybacks-capex-soars-investors-sour" target="_blank" rel="noopener noreferrer">Bloomberg vía resumen — Empresas de IA recortan recompras mientras el capex se dispara</a></p></div></div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> El precio sube con el grupo, pero la pregunta de fondo para 2027 es el retorno de ese capex de AWS, no el rebote de diciembre.</p></div>
+  <article class="stock" id="amzn" data-search="amzn amazon leo satelites anthropic nasdaq aws capex">
+    <div class="stock-head"><span class="ticker">AMZN</span><h2>Amazon</h2><span class="price">$268.98</span><span class="chg up">+1.74% preapertura</span></div>
+    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 19-21 dic</span> Amazon Leo lanzó el sábado su misión LF-04 (24 satélites, constelación &gt;450) y su participación en Anthropic sigue en el foco con la entrada de Anthropic hoy al Nasdaq-100.</p><p class="src">Fuentes: <a href="https://www.ventureatlas.org/industry/big-tech" target="_blank" rel="noopener noreferrer">Venture Atlas — Big Tech</a> · <a href="https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/" target="_blank" rel="noopener noreferrer">Reuters — Anthropic poised to fall on first day in Nasdaq 100</a></p></div></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> El catalizador de corto plazo es Anthropic (valor de su participación), el de fondo sigue siendo si el capex de AWS rinde; Fool la incluye entre sus compras para 2027 citando crecimiento de AWS &gt;40% proyectado 2027-2028 según la empresa.</p></div>
   </article>
-  <article class="stock" id="googl" data-search="googl alphabet google ftc privacidad infantil search recompras bloomberg">
-    <div class="stock-head"><span class="ticker">GOOGL</span><h2>Alphabet (Google)</h2><span class="price">$282.49</span><span class="chg up">+0.92% el 18 dic</span></div>
-    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 18 dic</span> Google acordó pagar US$1,000 millones para cerrar cargos de la FTC por privacidad infantil y permitir optar fuera de funciones de IA en Search.</p><p class="src">Fuente: <a href="https://aimuseum.se/pages/daily/2026-12-18-ainews.html" target="_blank" rel="noopener noreferrer">AI News Daily — 18 dic 2026</a></p></div></div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Multa manejable frente a su caja; el riesgo relevante sigue siendo regulatorio estructural, no este pago. Además suspendió recompras según Bloomberg.</p><p class="src">Fuente: <a href="https://card-benefits-tracker-188878564876.us-central1.run.app/moves/2026-12-18-ai-companies-shrink-buybacks-capex-soars-investors-sour" target="_blank" rel="noopener noreferrer">Bloomberg vía resumen — Empresas de IA recortan recompras mientras el capex se dispara</a></p></div>
+  <article class="stock" id="googl" data-search="googl alphabet google gemini helium anthropic tpu cloud">
+    <div class="stock-head"><span class="ticker">GOOGL</span><h2>Alphabet (Google)</h2><span class="price">$293.50</span><span class="chg up">+3.90% preapertura · la que más sube de la lista</span></div>
+    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 21 dic</span> Lidera la preapertura entre megacaps (+3.6% según Reuters a las 05:20 ET) en medio del foco en su modelo Gemini Helium para código y su participación en Anthropic.</p><p class="src">Fuente: <a href="https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/" target="_blank" rel="noopener noreferrer">Reuters — Futuros de Wall Street suben con chips y megacaps</a></p></div></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Liderazgo de Alphabet + Nvidia = el rally es de IA, no defensivo. Fool la rankea #2 para 2027 por TPU propios y Google Cloud; el riesgo sigue regulatorio, no operativo.</p></div>
   </article>
-  <article class="stock" id="meta" data-search="meta demanda seguridad adolescentes litigio recompras bloomberg mag 7">
-    <div class="stock-head"><span class="ticker">META</span><h2>Meta Platforms</h2><span class="price">$712.46</span><span class="chg up">+1.23% el 18 dic</span></div>
-    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · semana al 18 dic</span> Acordó resolver una demanda de seguridad de adolescentes por US$17,000 millones según el resumen semanal Mag 7.</p><p class="src">Fuente: <a href="https://www.distillintelligence.com/briefings/magnificent-7-2026-12-18" target="_blank" rel="noopener noreferrer">Distill Intelligence — Resumen semanal Magníficas 7, 18 dic 2026</a></p></div></div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Cifra material; vigilar si es pago único o abre la puerta a más litigios similares. También suspendió recompras según Bloomberg.</p><p class="src">Fuente: <a href="https://card-benefits-tracker-188878564876.us-central1.run.app/moves/2026-12-18-ai-companies-shrink-buybacks-capex-soars-investors-sour" target="_blank" rel="noopener noreferrer">Bloomberg vía resumen — Empresas de IA recortan recompras mientras el capex se dispara</a></p></div>
+  <article class="stock" id="meta" data-search="meta anthropic capitalizacion megacaps ia agentes publicidad">
+    <div class="stock-head"><span class="ticker">META</span><h2>Meta Platforms</h2><span class="price">$731.48</span><span class="chg up">+2.67% preapertura</span></div>
+    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 21 dic</span> +1.9% en preapertura según Reuters; Anthropic superó su capitalización el viernes (actualización: hoy Anthropic entra al Nasdaq-100 y META sigue subiendo con el grupo).</p><p class="src">Fuente: <a href="https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/" target="_blank" rel="noopener noreferrer">Reuters — Futuros de Wall Street suben con chips y megacaps</a></p></div></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Sin catalizador propio nuevo verificado hoy; sube por beta del grupo. La pregunta de fondo no cambia: cuánto del gasto en IA se convierte en ingresos de agentes/publicidad en 2027.</p></div>
   </article>
-  <article class="stock" id="msft" data-search="msft microsoft casa blanca seguridad ia capex guia cloud software">
-    <div class="stock-head"><span class="ticker">MSFT</span><h2>Microsoft</h2><span class="price">$452.15</span><span class="chg up">+2.95% el 18 dic</span></div>
-    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 18 dic</span> La que más subió de las grandes de la lista. Microsoft y Amazon se suman al acuerdo voluntario de seguridad de IA de la Casa Blanca.</p><p class="src">Fuente: <a href="https://aimuseum.se/pages/daily/2026-12-18-ainews.html" target="_blank" rel="noopener noreferrer">AI News Daily — 18 dic 2026</a></p></div></div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Liderazgo del viernes sugiere rotación hacia software/cloud defensivo dentro del rebote; recortó su guía de capex anual a ~US$170,000 millones desde US$175,000 millones.</p><p class="src">Fuente: <a href="https://card-benefits-tracker-188878564876.us-central1.run.app/moves/2026-12-18-ai-companies-shrink-buybacks-capex-soars-investors-sour" target="_blank" rel="noopener noreferrer">Bloomberg vía resumen — Empresas de IA recortan recompras mientras el capex se dispara</a></p></div>
+  <article class="stock" id="msft" data-search="msft microsoft nadella ciberseguridad ia azure">
+    <div class="stock-head"><span class="ticker">MSFT</span><h2>Microsoft</h2><span class="price">$459.52</span><span class="chg up">+1.63% preapertura</span></div>
+    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 21 dic</span> Satya Nadella propuso hoy poner herramientas avanzadas de IA a disposición de profesionales de ciberseguridad antes y a menor costo, ante vulnerabilidades más fáciles de explotar con IA.</p><p class="src">Fuente: <a href="https://www.gurufocus.com/news/9265426/msft-nadella-calls-for-lowcost-ai-cybersecurity-tools" target="_blank" rel="noopener noreferrer">GuruFocus — Nadella calls for low-cost AI cybersecurity tools</a></p></div></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Titular reputacional/producto, no de utilidades. Fool la deja en «mantener» para 2027 por ir detrás en modelo propio y chips, pese a Azure +48% el último trimestre.</p></div>
   </article>
-  <article class="stock" id="now" data-search="now servicenow rezagada nasdaq minimos legal valuacion">
-    <div class="stock-head"><span class="ticker">NOW</span><h2>ServiceNow</h2><span class="price">$79.49</span><span class="chg up">+0.44% el 18 dic</span></div>
-    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 18 dic</span> Rezagada frente al Nasdaq. Sin catalizador nuevo verificado hoy.</p><p class="src">Fuente: <a href="https://finnhub.io/?q=%22NOW%22" target="_blank" rel="noopener noreferrer">Finnhub — NOW</a></p></div></div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Sigue ~48% abajo en el año y cerca de mínimos; el rebote general no le alcanza, señal de duda específica (legal/valuación) sin resolver.</p></div>
+  <article class="stock" id="now" data-search="now servicenow wells fargo morgan stanley objetivo demanda colectiva crpo">
+    <div class="stock-head"><span class="ticker">NOW</span><h2>ServiceNow</h2><span class="price">$81.52</span><span class="chg up">+2.55% preapertura (04:43 ET)</span></div>
+    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 21 dic</span> Wells Fargo recortó su objetivo de US$175 a US$150 (mantiene overweight) en reporte del viernes publicado hoy; Morgan Stanley bajó el suyo de US$160 a US$110 según resumen del 21 dic. Hoy además circulan avisos de la demanda colectiva por la caída de octubre (fecha límite de demandante principal: 9 feb 2027).</p><p class="src">Fuentes: <a href="https://www.americanbankingnews.com/2026/12/21/servicenow-nysenow-stock-gets-price-target-cut-from-wells-fargo-company.html" target="_blank" rel="noopener noreferrer">AmericanBankingNews — ServiceNow gets price target cut from Wells Fargo</a> · <a href="https://idc.chase.com/newspublic/story?article=23fdb3c072753325&amp;controller=newspublic&amp;action=search&amp;module=default" target="_blank" rel="noopener noreferrer">Chase/BFA — Aviso demanda colectiva ServiceNow</a></p></div></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Rebota con el mercado, pero los recortes de objetivos confirman que el debate es cRPO/IA vs software por asientos, no el día a día. Objetivo promedio ~US$150 implica upside grande solo si el crecimiento se estabiliza.</p></div>
   </article>
-  <article class="stock" id="sofi" data-search="sofi motley fool guia utilidades 2027 beta rebote">
-    <div class="stock-head"><span class="ticker">SOFI</span><h2>SoFi Technologies</h2><span class="price">$13.13</span><span class="chg up">+4.12% el 18 dic</span></div>
-    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 18 dic</span> Motley Fool nota que cayó más de 50% en 2026 y cotiza a ~14x la guía de utilidades 2027 de la administración.</p><p class="src">Fuente: <a href="https://www.fool.com/investing/2026/12/18/prediction-this-will-be-sofi-s-stock-price-at-the-end-of-2027/" target="_blank" rel="noopener noreferrer">The Motley Fool — Predicción: precio de SoFi a fin de 2027 (18 dic)</a></p></div></div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Rebote con beta alta (2.3); la tesis depende de que cumpla esa guía 2027, no del movimiento de un día.</p></div>
+  <article class="stock" id="sofi" data-search="sofi truist objetivo edx markets sofiusd hold fed">
+    <div class="stock-head"><span class="ticker">SOFI</span><h2>SoFi Technologies</h2><span class="price">$13.31</span><span class="chg up">+1.37% preapertura</span></div>
+    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 20 dic</span> Truist recortó su objetivo de US$17 a US$15 (Hold) en reporte del viernes; EDX Markets usará servicios bancarios de SoFi y su red de liquidación 24/7 y planea listar SoFiUSD, sin contribución de ingresos revelada.</p><p class="src">Fuente: <a href="https://www.americanbankingnews.com/2026/12/20/sofi-technologies-nasdaqsofi-stock-jumps-4-1-heres-why.html" target="_blank" rel="noopener noreferrer">AmericanBankingNews — SoFi stock jumps 4.1%: here's why</a></p></div></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Consenso Hold con objetivo US$20.97: el mercado no paga la historia cripto/infraestructura hasta ver ingresos; con la Fed en modo restrictivo, el costo de fondeo sigue siendo el viento en contra.</p></div>
   </article>
-  <article class="stock" id="nflx" data-search="nflx netflix objetivo consenso crecimiento mercado">
-    <div class="stock-head"><span class="ticker">NFLX</span><h2>Netflix</h2><span class="price">$61.53</span><span class="chg up">+1.74% el 18 dic</span></div>
-    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 18 dic</span> Sin noticia propia verificada hoy; subió con el mercado.</p><p class="src">Fuente: <a href="https://finnhub.io/?q=%22NFLX%22" target="_blank" rel="noopener noreferrer">Finnhub — NFLX</a></p></div></div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Objetivo consenso $63.88 apenas ~4% arriba; el mercado sigue sin pagar por crecimiento.</p></div>
+  <article class="stock" id="nflx" data-search="nflx netflix fifa mundial 2030 2034 derechos muro pago">
+    <div class="stock-head"><span class="ticker">NFLX</span><h2>Netflix</h2><span class="price">$61.95</span><span class="chg up">+0.68% preapertura</span></div>
+    <div class="news"><div class="news-item"><p><span class="tag tag-news">Noticia · 17-21 dic</span> FIFA confirmó el 17 dic que Netflix tendrá en EE.UU. los Mundiales masculinos 2030 y 2034 (104 partidos c/u, inglés y español); el precio reportado es US$3,750-4,000 millones por ambos, no confirmado por FIFA ni Netflix. El fin de semana el debate fue el muro de pago en EE.UU.</p><p class="src">Fuente: <a href="https://trendandticker.com/news/markets/telecom-media/2026-12-18/netflix-nflx-fifa-world-cup-2030-2034-us-rights" target="_blank" rel="noopener noreferrer">TrendAndTicker — Netflix FIFA World Cup 2030/2034 US rights</a></p></div></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Es gasto de contenido a años, no catalizador de este trimestre; suma inventario publicitario en vivo pero a precio récord. La acción sigue ~34% abajo en el año: el mercado duda del crecimiento, no del catálogo.</p></div>
   </article>
   </div><!-- /.stocks-grid -->
 
-  <section id="cripto" data-search="cripto bitcoin btc ethereum eth soporte resistencia rebote sabado">
+  <section id="cripto" data-search="cripto bitcoin btc ethereum eth etf soporte resistencia">
     <h2 class="sec">Cripto · Bitcoin y Ethereum</h2>
     <div class="figures" style="margin-bottom:14px">
-      <div class="fig"><div class="t">Bitcoin (BTC) · mañana sábado 19 dic</div><div class="v">~US$47,071</div><div class="d up">+~5% en 24h</div></div>
-      <div class="fig"><div class="t">Ethereum (ETH) · mañana sábado 19 dic</div><div class="v">~US$1,567.82</div><div class="d up">+9.86% en 24h</div></div>
+      <div class="fig"><div class="t">Bitcoin (BTC) · mañana 21 dic</div><div class="v">~US$45,116</div><div class="d down">-3.04% en 24 h</div></div>
+      <div class="fig"><div class="t">Ethereum (ETH) · mañana 21 dic</div><div class="v">~US$1,495</div><div class="d down">-3.75% en 24 h</div></div>
     </div>
+    <p class="src">Fuentes: <a href="https://finnhub.io/?q=%22BTC%22" target="_blank" rel="noopener noreferrer">Finnhub — BTC</a> · <a href="https://finnhub.io/?q=%22ETH%22" target="_blank" rel="noopener noreferrer">Finnhub — ETH</a></p>
     <div class="news">
-      <div class="news-item"><p><span class="tag tag-news">Noticia · mañana sábado 19 dic</span> BTC ~US$47,071 (+~5% en 24h) y ETH ~US$1,567.82 (+9.86% en 24h).</p><p class="src">Fuente: <a href="https://www.lanacion.com.ar/economia/IA/criptomonedas-hoy-cotizacion-de-las-principales-divisas-digitales-al-19-de-diciembre-nid19122026/" target="_blank" rel="noopener noreferrer">La Nación — Criptomonedas hoy: cotización al 19 de diciembre</a></p></div>
+      <div class="news-item"><p><span class="tag tag-news">Noticia · 21 dic</span> Actualización vs sábado: el rebote (BTC ~US$47,000, ETH ~US$1,568) se borró el fin de semana; los ETF de Ether cortaron 11 semanas de salidas con entrada neta semanal de ~US$47.7 millones según datos citados hoy.</p><p class="src">Fuente: <a href="https://freekonomist.com/es/news/ethereum-holds-up-vs-bitcoin-etf-inflows-dormant-whale-2026-12-21/" target="_blank" rel="noopener noreferrer">Freekonomist — Ethereum resiste vs Bitcoin; entradas a ETF</a></p></div>
     </div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> A diferencia de ayer, cripto ahora acompaña el rally bursátil y ETH lidera; rebote desde niveles de miedo extremo, volatilidad alta el fin de semana con poca liquidez. Niveles a vigilar (análisis, no recomendación): BTC soporte ~US$45,500, resistencia ~US$47,500; ETH soporte ~US$1,500, resistencia ~US$1,600.</p></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Divergencia clara hoy: bolsas en verde, cripto en rojo = no es apetito de riesgo general, es rebote de megacaps. Niveles a vigilar (análisis, no recomendación): BTC soporte ~US$45,000, resistencia ~US$47,500; ETH soporte ~US$1,480-1,500, resistencia ~US$1,585.</p></div>
   </section>
 
-  <section id="mexico" data-search="mexico peso dolar banxico pausa fix cetes subasta sofipo inflacion">
+  <section id="mexico" data-search="mexico peso dolar banxico fix cetes sofipo finsus nu cajitas inflacion">
     <h2 class="sec">México / SOFIPOs</h2>
     <div class="figures" style="margin-bottom:14px">
-      <div class="fig"><div class="t">Peso · cierre viernes 18 dic</div><div class="v">20.13</div><div class="d down">Por dólar · depreciación 0.97% en el día</div></div>
-      <div class="fig"><div class="t">FIX Banxico · 18 dic</div><div class="v">20.0927</div><div class="d">Cierre de jornada 20.1365</div></div>
-      <div class="fig"><div class="t">Banxico</div><div class="v">6.25%</div><div class="d">Pausa (decisión del jueves)</div></div>
+      <div class="fig"><div class="t">Peso · lunes 21 dic</div><div class="v">~20.10</div><div class="d">Por dólar · FIX DOF 20.0927</div></div>
+      <div class="fig"><div class="t">Banxico</div><div class="v">6.25%</div><div class="d">Pausa (jueves, 4-1)</div></div>
+      <div class="fig"><div class="t">CETES · subasta 15 dic</div><div class="v">28d 6.21%</div><div class="d">91d 6.47% · 182d 6.64% · 364d 6.88%</div></div>
     </div>
     <div class="news">
-      <div class="news-item"><p><span class="tag tag-news">Noticia · 18 dic</span> Peso: cerró el viernes 18 en 20.13 por dólar, depreciación de 0.97% en el día y 1.39% en la semana, tras la pausa de Banxico en 6.25% (decisión del jueves, ya reportada ayer; hoy la actualización es el cierre sobre 20).</p><p class="src">Fuente: <a href="https://www.elfinanciero.com.mx/mercados/2026/12/18/peso-dolar-precio-hoy-18-de-diciembre-de-2026/" target="_blank" rel="noopener noreferrer">El Financiero — Peso-dólar: precio hoy 18 de diciembre de 2026</a></p></div>
-      <div class="news-item"><p><span class="tag tag-data">Dato · 18 dic</span> FIX Banxico 18 dic: 20.0927; cierre de jornada 20.1365.</p><p class="src">Fuente: <a href="https://mercadosmexico.com/cierre/2026-12-18" target="_blank" rel="noopener noreferrer">Mercados México — Cierre 18 dic 2026</a></p></div>
-      <div class="news-item"><p><span class="tag tag-data">Dato · última subasta 15 dic</span> CETES: 28d 6.21%, 91d 6.47%, 182d 6.64%, 364d 6.88% (sin cambio, referencia).</p><p class="src">Fuente: <a href="https://chidonomics.com/apertura-de-mercados-18-de-diciembre-de-2026/" target="_blank" rel="noopener noreferrer">Chidonomics — Apertura de mercados, 18 de diciembre de 2026</a></p></div>
+      <div class="news-item"><p><span class="tag tag-news">Noticia · 21 dic</span> El dólar arranca en 20.10 pesos, depreciación de 1.48% en siete días, con reducción de apuestas a favor del peso en futuros de Chicago tras la pausa de Banxico en 6.25% (jueves, 4-1) y alza de sus pronósticos de inflación (4T26: 3.7%→4.0%).</p><p class="src">Fuente: <a href="https://lado.mx/noticia/22611453/" target="_blank" rel="noopener noreferrer">Lado.mx — Dólar hoy</a></p></div>
+      <div class="news-item"><p><span class="tag tag-data">Dato · tasas observadas 20 dic</span> Finsus a la vista 7.01%; Nu Cajitas 6.25% y Cajita Turbo 13% (vigente hasta 30 dic, con condiciones). Sin cambios observados el fin de semana.</p><p class="src">Fuente: <a href="https://fineri.app/blog/tasas-de-inversion-hoy" target="_blank" rel="noopener noreferrer">Fineri — Tasas de inversión hoy</a></p></div>
+      <div class="news-item"><p><span class="tag tag-data">Dato · CETES subasta 15 dic</span> 28d 6.21%, 91d 6.47%, 182d 6.64%, 364d 6.88%.</p><p class="src">Fuente: <a href="https://www.banxico.org.mx/tipcamb/llenarTasasInteresAction.do" target="_blank" rel="noopener noreferrer">Banxico — Tasas de interés</a></p></div>
     </div>
-    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Con Banxico en pausa prolongada y el dólar global fuerte, el peso perdió el nivel de 20; para carteras en pesos, asegurar plazo en SOFIPO/CETES sigue pagando arriba de la inflación de noviembre (3.88%), pero el tipo de cambio es el riesgo a vigilar el lunes. Sin tabla semanal de tasas hoy (es sábado, formato corto).</p></div>
+    <div class="analysis"><p><span class="tag tag-analysis">Análisis</span> Con Banxico en pausa y pronósticos de inflación al alza, asegurar plazo en SOFIPO/CETES sigue pagando arriba de la inflación de noviembre (3.88%), pero el peso sobre 20 y el PCE del miércoles mandan en el corto plazo. Hoy es lunes: la tabla semanal completa de tasas SOFIPO va el viernes.</p></div>
+  </section>
+
+  <section id="vigilar" data-search="que vigilar semana camara chips anthropic pce pib navidad reportes trimestrales">
+    <h2 class="sec">Qué vigilar esta semana</h2>
+    <div class="watch">
+      <div class="news">
+        <div class="news-item"><p><strong>Hoy lunes:</strong> voto de la Cámara sobre controles de chips; primer día de Anthropic en el Nasdaq-100.</p><p class="src">Fuentes: <a href="https://www.infobae.com/estados-unidos/2026/12/21/la-camara-de-representantes-de-eeuu-busca-aprobar-un-paquete-de-nuevas-restricciones-a-las-exportaciones-de-chips-avanzados-de-nvidia/" target="_blank" rel="noopener noreferrer">Infobae — Cámara y controles de chips</a> · <a href="https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/" target="_blank" rel="noopener noreferrer">Reuters — Anthropic en el Nasdaq-100</a></p></div>
+        <div class="news-item"><p><strong>Miércoles 23:</strong> PCE de noviembre (consenso subyacente +0.2% mensual) y PIB final 3T (4.3% esperado) en EE.UU.</p><p class="src">Fuente: <a href="https://www.tuinformedemercados.com/ediciones/2026-12-21" target="_blank" rel="noopener noreferrer">TuInformeDeMercados — Edición 21 dic 2026</a></p></div>
+        <div class="news-item"><p><strong>Jueves 24:</strong> bolsa EE.UU. cierra 1:00 p.m. ET; <strong>viernes 25</strong> cerrada por Navidad.</p></div>
+        <div class="news-item"><p><strong>Reportes trimestrales próximos</strong> (fechas estimadas Finnhub): NFLX 18 ene, MSFT y META 26 ene, SOFI 28 ene, GOOGL 2 feb, AMZN 3 feb, NVDA 23 feb 2027.</p><p class="src">Fuentes: <a href="https://finnhub.io/?q=%22NFLX%22" target="_blank" rel="noopener noreferrer">Finnhub — NFLX</a> · <a href="https://finnhub.io/?q=%22MSFT%22" target="_blank" rel="noopener noreferrer">Finnhub — MSFT</a> · <a href="https://finnhub.io/?q=%22META%22" target="_blank" rel="noopener noreferrer">Finnhub — META</a> · <a href="https://finnhub.io/?q=%22SOFI%22" target="_blank" rel="noopener noreferrer">Finnhub — SOFI</a> · <a href="https://finnhub.io/?q=%22GOOGL%22" target="_blank" rel="noopener noreferrer">Finnhub — GOOGL</a> · <a href="https://finnhub.io/?q=%22AMZN%22" target="_blank" rel="noopener noreferrer">Finnhub — AMZN</a> · <a href="https://finnhub.io/?q=%22NVDA%22" target="_blank" rel="noopener noreferrer">Finnhub — NVDA</a></p></div>
+      </div>
+    </div>
   </section>
 
   <section id="deepdive" data-search="deep dive mañana pedir investigue fondo tema especial accion preocupa">
@@ -366,7 +379,7 @@ table.quick td.num{white-space:nowrap}
   </section>
 
   <footer class="disclaimer">
-    <p>Precios de cierre del viernes 18 de diciembre de 2026, salvo que se indique otra fecha. Sin recomendación personalizada; información para análisis.</p>
+    <p>Preapertura del lunes 21 de diciembre de 2026 y cierres del viernes 18, salvo que se indique otra fecha. Sin recomendación personalizada; información para análisis.</p>
   </footer>
   </div><!-- /.main-col -->
   </div><!-- /.layout -->
